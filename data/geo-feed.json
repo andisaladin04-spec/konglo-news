@@ -1,7 +1,467 @@
 {
-  "updated": "2026-12-12T00:43:36.408052+00:00",
+  "updated": "2026-12-12T15:08:31.032503+00:00",
   "count": 150,
   "items": [
+    {
+      "title": "Iraq denies it is seeking to buy Russian S-400 air defences",
+      "link": "https://www.aljazeera.com/news/2026/12/12/iraq-denies-it-is-seeking-to-buy-russian-s-400-air-defences?traffic_source=rss",
+      "summary": "Baghdad says reports &#039;unfounded&#039; after US President Trump suggests Iraq is &#039;looking at&#039; buying the systems from Turkiye.",
+      "published": "2026-12-12T14:39:43+00:00",
+      "source": "Al Jazeera",
+      "groups": [
+        "Geopolitics"
+      ],
+      "matched": [
+        "Trump"
+      ],
+      "big": false,
+      "id": "5d17619421f5b614"
+    },
+    {
+      "title": "Amran Jadi Wapres, Bobby Berharap Sumut Makin Diperhatikan",
+      "link": "https://www.cnnindonesia.com/nasional/20261212204451-20-1438152/amran-jadi-wapres-bobby-berharap-sumut-makin-diperhatikan",
+      "summary": "Gubernur Sumut Bobby Nasution merespons terpilihnya Andi Amran Sulaiman sebagai Wakil Presiden RI menggantikan Gibran Rakabuming Raka.",
+      "published": "2026-12-12T14:10:27+00:00",
+      "source": "CNN Indonesia",
+      "groups": [
+        "Government / Policy"
+      ],
+      "matched": [
+        "Gibran"
+      ],
+      "big": false,
+      "id": "b460bf10f3c2917b"
+    },
+    {
+      "title": "DPR AS Setujui Resolusi Akhiri Perang Iran, Trump Harus Tarik Pasukan",
+      "link": "https://www.cnnindonesia.com/internasional/20261212193238-134-1438145/dpr-as-setujui-resolusi-akhiri-perang-iran-trump-harus-tarik-pasukan",
+      "summary": "DPR AS menyetujui resolusi untuk mengakhiri perang dengan Iran pekan ini. Dengan demikian, Trump diperintahkan tarik pasukan.",
+      "published": "2026-12-12T14:00:38+00:00",
+      "source": "CNN Indonesia",
+      "groups": [
+        "Geopolitics",
+        "Government / Policy"
+      ],
+      "matched": [
+        "DPR",
+        "Trump"
+      ],
+      "big": false,
+      "id": "051b6d3097a83e81"
+    },
+    {
+      "title": "G20 Summit: Indonesia to Advocate Policy Space for Developing Nations",
+      "link": "https://en.tempo.co/read/2125539/g20-summit-indonesia-to-advocate-policy-space-for-developing-nations",
+      "summary": "Indonesia aims to serve as a consensus builder at G20 Summit by promoting outcome-oriented economic cooperations.",
+      "published": "2026-12-12T13:48:47+00:00",
+      "source": "Tempo.co",
+      "groups": [
+        "Geopolitics"
+      ],
+      "matched": [
+        "G20"
+      ],
+      "big": false,
+      "id": "0d1a7fa69dafc5b2"
+    },
+    {
+      "title": "Menhub sebut potensi pergerakan 20,95 juta orang puncak mudik Nataru",
+      "link": "https://www.antaranews.com/berita/5917535/menhub-sebut-potensi-pergerakan-2095-juta-orang-puncak-mudik-nataru",
+      "summary": "Menteri Perhubungan (Menhub) Dudy Purwagandhi menyebut puncak keberangkatan mudik angkutan Natal dan Tahun Baru ...",
+      "published": "2026-12-12T13:46:10+00:00",
+      "source": "Antara News",
+      "groups": [
+        "Government / Policy"
+      ],
+      "matched": [
+        "menteri"
+      ],
+      "big": false,
+      "id": "c27a85566357896c"
+    },
+    {
+      "title": "Guru besar UMY tawarkan enam tahap penyelesaian sengketa asap ASEAN",
+      "link": "https://www.antaranews.com/berita/5917523/guru-besar-umy-tawarkan-enam-tahap-penyelesaian-sengketa-asap-asean",
+      "summary": "Guru Besar Universitas Muhammadiyah Yogyakarta (UMY) bidang Hukum Penyelesaian Sengketa Internasional Yordan Gunawan ...",
+      "published": "2026-12-12T13:37:24+00:00",
+      "source": "Antara News",
+      "groups": [
+        "Geopolitics"
+      ],
+      "matched": [
+        "ASEAN"
+      ],
+      "big": false,
+      "id": "89dd5762c3666d2a"
+    },
+    {
+      "title": "Hendry Munief harap Wapres Amran perkuat ekonomi kerakyatan",
+      "link": "https://www.antaranews.com/berita/5917499/hendry-munief-harap-wapres-amran-perkuat-ekonomi-kerakyatan",
+      "summary": "Anggota Komisi VII DPR RI Hendry Munief berharap Wakil Presiden Andi Amran Sulaiman memperkuat ekonomi kerakyatan ...",
+      "published": "2026-12-12T13:26:04+00:00",
+      "source": "Antara News",
+      "groups": [
+        "Government / Policy"
+      ],
+      "matched": [
+        "DPR"
+      ],
+      "big": false,
+      "id": "259750e28021658b"
+    },
+    {
+      "title": "OIKN matangkan kesiapan Gereja Katolik IKN jelang misa Natal",
+      "link": "https://www.antaranews.com/video/5917491/oikn-matangkan-kesiapan-gereja-katolik-ikn-jelang-misa-natal",
+      "summary": "ANTARA - Otorita Ibu Kota Nusantara (OIKN) mematangkan kelengkapan bangunan dan fasilitas Gereja Katolik IKN agar dapat ...",
+      "published": "2026-12-12T13:18:25+00:00",
+      "source": "Antara News",
+      "groups": [
+        "Commodity / Energy Policy"
+      ],
+      "matched": [
+        "IKN"
+      ],
+      "big": false,
+      "id": "c5ab1059df955f98"
+    },
+    {
+      "title": "Russia, Ukraine agree holiday ceasefire: Will it hold?",
+      "link": "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold?traffic_source=rss",
+      "summary": "Moscow and Kyiv back two short truces and a 3,404-person prisoner swap after Trump calls Putin and Zelenskyy.",
+      "published": "2026-12-12T12:14:09+00:00",
+      "source": "Al Jazeera",
+      "groups": [
+        "Geopolitics"
+      ],
+      "matched": [
+        "Trump"
+      ],
+      "big": false,
+      "id": "231c4e61d3adb58b"
+    },
+    {
+      "title": "Satria Muda lepas Abraham Damar Grahita",
+      "link": "https://www.antaranews.com/berita/5917435/satria-muda-lepas-abraham-damar-grahita",
+      "summary": "Satria Muda Pertamina Bandung memutuskan melepas kapten tim, Abraham Damar Grahita, setelah manajemen dan pemain ...",
+      "published": "2026-12-12T12:03:24+00:00",
+      "source": "Antara News",
+      "groups": [
+        "Commodity / Energy Policy"
+      ],
+      "matched": [
+        "Pertamina"
+      ],
+      "big": false,
+      "id": "2cecee21a525a707"
+    },
+    {
+      "title": "Fadil Zon nilai terpilihnya Amran sejalan dengan visi Presiden",
+      "link": "https://www.antaranews.com/berita/5917431/fadil-zon-nilai-terpilihnya-amran-sejalan-dengan-visi-presiden",
+      "summary": "Menteri Kebudayaan Fadli Zon menilai terpilihnya Andi Amran Sulaiman sebagai Wakil Presiden RI sejalan dengan visi ...",
+      "published": "2026-12-12T11:57:54+00:00",
+      "source": "Antara News",
+      "groups": [
+        "Government / Policy"
+      ],
+      "matched": [
+        "menteri"
+      ],
+      "big": false,
+      "id": "0f769c4495b316a9"
+    },
+    {
+      "title": "Serangan siber ganggu layanan pemerintah di Republik Ceko",
+      "link": "https://www.antaranews.com/berita/5917399/serangan-siber-ganggu-layanan-pemerintah-di-republik-ceko",
+      "summary": "Serangan siber besar telah mengganggu sejumlah layanan publik di seluruh Republik Ceko, ungkap Menteri Dalam Negeri ...",
+      "published": "2026-12-12T11:30:18+00:00",
+      "source": "Antara News",
+      "groups": [
+        "Government / Policy"
+      ],
+      "matched": [
+        "menteri"
+      ],
+      "big": false,
+      "id": "bd8781d3969db8de"
+    },
+    {
+      "title": "Wamentan Saleh: Industri pupuk fondasi swasembada pangan berkelanjutan",
+      "link": "https://www.antaranews.com/berita/5917387/wamentan-saleh-industri-pupuk-fondasi-swasembada-pangan-berkelanjutan",
+      "summary": "Wakil Menteri Pertanian (Wamentan) Muhammad Saleh Mustafa menegaskan penguatan industri pupuk nasional menjadi fondasi ...",
+      "published": "2026-12-12T11:18:36+00:00",
+      "source": "Antara News",
+      "groups": [
+        "Government / Policy"
+      ],
+      "matched": [
+        "menteri"
+      ],
+      "big": false,
+      "id": "c5c7b7661a4ea724"
+    },
+    {
+      "title": "Tetap Menko PMK, Sugiono Tegaskan Terus Beri yang Terbaik",
+      "link": "https://www.cnnindonesia.com/nasional/20261212161121-32-1438093/tetap-menko-pmk-sugiono-tegaskan-terus-beri-yang-terbaik",
+      "summary": "Menko PMK, Sugiono, menegaskan akan terus memberikan yang terbaik untuk membantu pemerintahan Presiden Prabowo Subianto.",
+      "published": "2026-12-12T10:55:00+00:00",
+      "source": "CNN Indonesia",
+      "groups": [
+        "Government / Policy"
+      ],
+      "matched": [
+        "Prabowo"
+      ],
+      "big": false,
+      "id": "e9152412eef75bee"
+    },
+    {
+      "title": "PLN to Build 2000ckm Transmission Lines Across Three Islands",
+      "link": "https://en.tempo.co/read/2125531/pln-to-build-2000ckm-transmission-lines-across-three-islands",
+      "summary": "PLN will construct an electricity transmission network spanning 2,068 km in Sumatra, Kalimantan, and Java.",
+      "published": "2026-12-12T10:11:54+00:00",
+      "source": "Tempo.co",
+      "groups": [
+        "Commodity / Energy Policy"
+      ],
+      "matched": [
+        "PLN"
+      ],
+      "big": false,
+      "id": "ce6666b40f0bb358"
+    },
+    {
+      "title": "Amran Bicara soal Penggantinya sebagai Menteri Pertanian",
+      "link": "https://www.cnnindonesia.com/nasional/20261212152553-32-1438073/amran-bicara-soal-penggantinya-sebagai-menteri-pertanian",
+      "summary": "Wapres Andi Amran Sulaiman menyerahkan kepada Presiden Prabowo Subianto terkait siapa yang akan menjabat posisi Menteri Pertanian.",
+      "published": "2026-12-12T10:00:00+00:00",
+      "source": "CNN Indonesia",
+      "groups": [
+        "Government / Policy"
+      ],
+      "matched": [
+        "Prabowo",
+        "menteri"
+      ],
+      "big": false,
+      "id": "6c9688b45a2146ac"
+    },
+    {
+      "title": "Trump Sebut Putin Setuju Setop Serang Ukraina selama Tahun Baru",
+      "link": "https://www.cnnindonesia.com/internasional/20261212161816-134-1438094/trump-sebut-putin-setuju-setop-serang-ukraina-selama-tahun-baru",
+      "summary": "Presiden Amerika Serikat (AS) Donald Trump mengatakan Presiden Rusia Vladimir Putin setuju untuk gencatan senjata dengan Ukraina selama libur tahun baru.",
+      "published": "2026-12-12T09:30:52+00:00",
+      "source": "CNN Indonesia",
+      "groups": [
+        "Geopolitics"
+      ],
+      "matched": [
+        "Trump"
+      ],
+      "big": false,
+      "id": "8785ca169f14123b"
+    },
+    {
+      "title": "Amran Akui Dapat Wejangan dan Masukan dari JK di Gedung MPR",
+      "link": "https://www.cnnindonesia.com/nasional/20261212140749-32-1438047/amran-akui-dapat-wejangan-dan-masukan-dari-jk-di-gedung-mpr",
+      "summary": "Wapres Amran mengaku dapat wejangan berharga dari JK kala bertemu di MPR saat pelantikan Wapres. Amran menghargai masukan JK, namun enggan berbagi detail.",
+      "published": "2026-12-12T09:25:16+00:00",
+      "source": "CNN Indonesia",
+      "groups": [
+        "Government / Policy"
+      ],
+      "matched": [
+        "MPR"
+      ],
+      "big": false,
+      "id": "991db473635b09a8"
+    },
+    {
+      "title": "VIDEO: Presiden Prabowo Kenalkan Amran Sebagai Wapres di Rapat Kabinet",
+      "link": "https://www.cnnindonesia.com/tv/20261212154955-400-1438081/video-presiden-prabowo-kenalkan-amran-sebagai-wapres-di-rapat-kabinet",
+      "summary": "Presiden Prabowo Kenalkan Amran Sebagai Wapres di Rapat Kabinet",
+      "published": "2026-12-12T09:10:29+00:00",
+      "source": "CNN Indonesia",
+      "groups": [
+        "Government / Policy"
+      ],
+      "matched": [
+        "Prabowo",
+        "kabinet"
+      ],
+      "big": false,
+      "id": "8a932c6605db3cce"
+    },
+    {
+      "title": "VIDEO: Gibran Soal Amran: Lebih Baik Dari Saya, Jokowi Ucapkan Selamat",
+      "link": "https://www.cnnindonesia.com/tv/20261212160211-400-1438090/video-gibran-soal-amran-lebih-baik-dari-saya-jokowi-ucapkan-selamat",
+      "summary": "Gibran Soal Amran; Lebih Baik Dari Saya, Jokowi Ucapkan Selamat",
+      "published": "2026-12-12T09:06:23+00:00",
+      "source": "CNN Indonesia",
+      "groups": [
+        "Government / Policy"
+      ],
+      "matched": [
+        "Gibran"
+      ],
+      "big": false,
+      "id": "5af28a83f6370019"
+    },
+    {
+      "title": "Prabowo Batal Bertemu Anwar Ibrahim di Malaysia, Kenapa?",
+      "link": "https://www.cnnindonesia.com/internasional/20261212155638-106-1438088/prabowo-batal-bertemu-anwar-ibrahim-di-malaysia-kenapa",
+      "summary": "Presiden RI Prabowo Subianto batal singgah di Malaysia untuk bertemu dengan Perdana Menteri Anwar Ibrahim pada Jumat (11/12) malam.",
+      "published": "2026-12-12T09:05:13+00:00",
+      "source": "CNN Indonesia",
+      "groups": [
+        "Government / Policy"
+      ],
+      "matched": [
+        "Prabowo",
+        "menteri"
+      ],
+      "big": false,
+      "id": "07d2d40b2d4ae445"
+    },
+    {
+      "title": "Putin Sebut Trump Setuju Bebaskan Jurnalis Rusia yang Ditahan AS",
+      "link": "https://www.cnnindonesia.com/internasional/20261212141344-134-1438049/putin-sebut-trump-setuju-bebaskan-jurnalis-rusia-yang-ditahan-as",
+      "summary": "Putin mengatakan Trump setuju soal pembebasan jurnalis Rusia yang ditahan otoritas AS.",
+      "published": "2026-12-12T08:25:10+00:00",
+      "source": "CNN Indonesia",
+      "groups": [
+        "Geopolitics"
+      ],
+      "matched": [
+        "Trump"
+      ],
+      "big": false,
+      "id": "1ababb1c40962374"
+    },
+    {
+      "title": "Hidden Deficits Weighs on the Rupiah",
+      "link": "https://en.tempo.co/read/2125528/hidden-deficits-weighs-on-the-rupiah",
+      "summary": "Indonesia's hidden fiscal deficit is taking its toll on the rupiah. Monetary intervention treats the symptoms, not the disease.",
+      "published": "2026-12-12T08:22:58+00:00",
+      "source": "Tempo.co",
+      "groups": [
+        "Macro / Economy"
+      ],
+      "matched": [
+        "rupiah"
+      ],
+      "big": true,
+      "id": "3cfbfcc6398cbef4"
+    },
+    {
+      "title": "Sugiono Bangga dan Bahagia Amran Jadi Wapres RI",
+      "link": "https://www.cnnindonesia.com/nasional/20261212144834-32-1438065/sugiono-bangga-dan-bahagia-amran-jadi-wapres-ri",
+      "summary": "Menteri PMK Sugiono ucapkan selamat kepada Andi Amran Sulaiman sebagai Wakil Presiden RI. Sugiono berharap kerja sama untuk rakyat dan kesatuan bangsa.",
+      "published": "2026-12-12T07:55:33+00:00",
+      "source": "CNN Indonesia",
+      "groups": [
+        "Government / Policy"
+      ],
+      "matched": [
+        "menteri"
+      ],
+      "big": false,
+      "id": "99bcd224819400be"
+    },
+    {
+      "title": "Ekonom Ungkap Syarat Amran Sukses Jadi Wapres Prabowo",
+      "link": "https://www.cnnindonesia.com/ekonomi/20261212141148-532-1438048/ekonom-ungkap-syarat-amran-sukses-jadi-wapres-prabowo",
+      "summary": "Ekonom Universitas Andalas Syafruddin Karimi menilai keberhasilan Wapres Andi Amran Sulaiman bergantung pada kemampuan menerjemahkan agenda prioritas Prabowo.",
+      "published": "2026-12-12T07:23:21+00:00",
+      "source": "CNN Indonesia",
+      "groups": [
+        "Government / Policy"
+      ],
+      "matched": [
+        "Prabowo"
+      ],
+      "big": false,
+      "id": "42d6b597cf2bac50"
+    },
+    {
+      "title": "Gedung Putih Bela KTT G20 Digelar di Klub Golf Trump",
+      "link": "https://www.cnnindonesia.com/internasional/20261212091029-134-1437979/gedung-putih-bela-ktt-g20-digelar-di-klub-golf-trump",
+      "summary": "Gedung Putih membela keputusan Presiden AS, Donald Trump, yang menggelar KTT G20 di klub golf miliknya di Miami, Florida.",
+      "published": "2026-12-12T06:20:00+00:00",
+      "source": "CNN Indonesia",
+      "groups": [
+        "Geopolitics"
+      ],
+      "matched": [
+        "G20",
+        "Trump"
+      ],
+      "big": false,
+      "id": "b172665e31599f38"
+    },
+    {
+      "title": "Selain Prabowo, Siapa Pemimpin Dunia yang Hadir di G20 Miami?",
+      "link": "https://www.cnnindonesia.com/internasional/20261212124025-134-1438034/selain-prabowo-siapa-pemimpin-dunia-yang-hadir-di-g20-miami",
+      "summary": "Sejumlah pemimpin dunia akan bertandang ke Miami, Florida, Amerika Serikat (AS), untuk menghadiri Konferensi Tingkat Tinggi (KTT) G20. Berikut daftarnya.",
+      "published": "2026-12-12T06:00:32+00:00",
+      "source": "CNN Indonesia",
+      "groups": [
+        "Geopolitics",
+        "Government / Policy"
+      ],
+      "matched": [
+        "G20",
+        "Prabowo"
+      ],
+      "big": false,
+      "id": "42b2bf5339995d67"
+    },
+    {
+      "title": "Prabowo: Govt Economic Interventions Do Not Oppose Market Mechanisms",
+      "link": "https://en.tempo.co/read/2125519/prabowo-govt-economic-interventions-do-not-oppose-market-mechanisms",
+      "summary": "President Prabowo said his administration does not intend to oppose the market mechanism through its economic intervention policies.",
+      "published": "2026-12-12T04:02:49+00:00",
+      "source": "Tempo.co",
+      "groups": [
+        "Government / Policy"
+      ],
+      "matched": [
+        "Prabowo"
+      ],
+      "big": false,
+      "id": "ac704d8bd278d98d"
+    },
+    {
+      "title": "Prabowo: Govt Committed to Serving People from Aceh to Papua",
+      "link": "https://en.tempo.co/read/2125517/prabowo-govt-committed-to-serving-people-from-aceh-to-papua",
+      "summary": "President Prabowo has reaffirmed his government's commitment to addressing the needs of communities across Indonesia.",
+      "published": "2026-12-12T03:00:16+00:00",
+      "source": "Tempo.co",
+      "groups": [
+        "Government / Policy"
+      ],
+      "matched": [
+        "Prabowo"
+      ],
+      "big": false,
+      "id": "79d5f939ab9badad"
+    },
+    {
+      "title": "Prabowo Departs for Miami to Attend G20 Summit",
+      "link": "https://en.tempo.co/read/2125514/prabowo-departs-for-miami-to-attend-g20-summit",
+      "summary": "President Prabowo departed from Jakarta for Miami on Friday evening.",
+      "published": "2026-12-12T01:31:25+00:00",
+      "source": "Tempo.co",
+      "groups": [
+        "Geopolitics",
+        "Government / Policy"
+      ],
+      "matched": [
+        "G20",
+        "Prabowo"
+      ],
+      "big": false,
+      "id": "31d1d7b918dd92c3"
+    },
     {
       "title": "Kemarin, MPR tetapkan Amran sebagai Wapres, Prabowo hadiri pelantikan",
       "link": "https://www.antaranews.com/berita/5916547/kemarin-mpr-tetapkan-amran-sebagai-wapres-prabowo-hadiri-pelantikan",
@@ -1119,6 +1579,24 @@
       "id": "2a408b34dd4b0ae1"
     },
     {
+      "title": "Fed raises interest rates as Trump demands a cut - here's what it means",
+      "link": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+      "summary": "The Federal Reserve's interest rate decisions affect everything from mortgages to car loans",
+      "published": "2026-12-09T21:05:59+00:00",
+      "source": "BBC Business",
+      "groups": [
+        "Geopolitics",
+        "Global Finance"
+      ],
+      "matched": [
+        "Federal Reserve",
+        "Trump",
+        "interest rate"
+      ],
+      "big": false,
+      "id": "7bd338e592449124"
+    },
+    {
       "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
       "link": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
       "summary": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.",
@@ -1860,505 +2338,6 @@
       ],
       "big": false,
       "id": "cac5d20fb085028d"
-    },
-    {
-      "title": "Di Balik Ekonomi 'Prabowo Effect' 2026 - MetroTVNews.com",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeHdLeXRnNG1tamFWR3NHSkhmejZkN3lTZm0tZGdUUkszUXQzQmhFcWhUaXBKTzh1enNpT0tUYklvVm5mZFh5Q3NVN1NCdDdmR21LUHlzNDU3YzE5RS12MW1kUTEyRWIyZS1ScTUteFJiMjhmWl8xY3dtLUdpVk5fc3JUSE4?oc=5",
-      "summary": "Di Balik Ekonomi 'Prabowo Effect' 2026&nbsp;&nbsp;MetroTVNews.com",
-      "published": "2026-05-12T07:00:00+00:00",
-      "source": "GNews – Prabowo APBN",
-      "groups": [
-        "Government / Policy"
-      ],
-      "matched": [
-        "Prabowo"
-      ],
-      "big": false,
-      "id": "294b743b84b48d04"
-    },
-    {
-      "title": "Strategi Fiskal Presiden Prabowo: Utang Dijaga di Bawah 40%, Defisit Tetap 3% - MetroTVNews.com",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZDZORW5pT1ZwektRT1R0M2U0Qi1ZbmZhTVo4UElBc0s2ZUVMcExmX1h1cVBEWTB1c0ZyMGhMdlpGNXM2WGQtdW80MkFXcEMyT1QwaUdaSXprdUIyamV3bDFyV3A5dU1nMnhfdHpVaGFFUmtucnE2M2dzeUlPdWllRmZNYmdydVRsMWNQbkU0MU81ZzRZVWFVMU5WZVdBblROSmVXSjZ6bXhMOU16OGtTbzgyMkU2Zw?oc=5",
-      "summary": "Strategi Fiskal Presiden Prabowo: Utang Dijaga di Bawah 40%, Defisit Tetap 3%&nbsp;&nbsp;MetroTVNews.com",
-      "published": "2026-04-08T07:00:00+00:00",
-      "source": "GNews – Prabowo APBN",
-      "groups": [
-        "Government / Policy"
-      ],
-      "matched": [
-        "Prabowo"
-      ],
-      "big": false,
-      "id": "e88e527e921f56b9"
-    },
-    {
-      "title": "Indonesia's central bank intervenes in FX market after the rupiah hits a record low - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUUFDMzBmdUNadzJVM1k0MUx1Tm9UaGpLRTgtU3lPOTF2LUdWZzB6eTR2dDZKSXd0bk80SE9MOUs0OHRpZ3NSMWpxN1M3ZnNDRVNKZkdqdjRuMU9SZENjbVF0ZVE3aThtWXFBWjJETW1LUHlTMjZSdGpqN19oNk5tekJhb3c5dTlzU1Q5SXNRamo3S04xYXpvY3pndDF3U2NZb1BuTWY3ZksxenhqVTFnWTRCWF9ETGs3THZ4cGl6S2pCUEk3N1hJaFhjd0VUN0l4?oc=5",
-      "summary": "Indonesia's central bank intervenes in FX market after the rupiah hits a record low&nbsp;&nbsp;Reuters",
-      "published": "2026-04-06T07:00:00+00:00",
-      "source": "Reuters – Indonesia",
-      "groups": [
-        "Macro / Economy"
-      ],
-      "matched": [
-        "rupiah"
-      ],
-      "big": true,
-      "id": "6d67eae4fa3078fb"
-    },
-    {
-      "title": "Bank Indonesia may defend rupiah amid volatile oil, analysts say - The Business Times",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORGVnQzBxaElwNFpuOVhZWm53UWN2NE5nOVhGV0FGN2I2VklNSHpGakVtbFp1NUtkdVg1SWpZTnZSazJQTXJwWlU4R1lzeFNidUVNa3FYMXMtSDBhV0FjMlF5NUdFb2lNTEFRZ2EyS1EyTkhQbkJWaFNOQTZsSjB2OU5HaERLVzhmeElJOTNGWnF2aGtCX1IxTXlIbUM2TVE0Xy1UbkU4RmliVWlNWHRBRFBzMVpscFFLTDlxcHE0Vm1PTmxLR0IwUHBR?oc=5",
-      "summary": "Bank Indonesia may defend rupiah amid volatile oil, analysts say&nbsp;&nbsp;The Business Times",
-      "published": "2026-03-10T07:00:00+00:00",
-      "source": "Reuters – Indonesia",
-      "groups": [
-        "Macro / Economy"
-      ],
-      "matched": [
-        "Bank Indonesia",
-        "rupiah"
-      ],
-      "big": true,
-      "id": "7c746bdaf44a7a6b"
-    },
-    {
-      "title": "Beijing Sees Opening in U.S. Trade War After Court Blunts Trump’s Tariff Weapon - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNb3F5SFlQNmNoSFh0aGszcVZwY3FWT0phM1pxQkdVSDIyaWpMSWQyMHBFdkxEeHNyUkFONWFDdmxVWGIzeDVla3RNenpibnFpdEhsUjRTcTVJNlhnQzNSaXlMWTBLeHhhbXpITG5JcVlua2VvVklaZUpPRDAyTmVGOTdGXzJiVnRua1BiTVFXbHY5amlra3VRNV8zYlhIM3N5aHdzRUo3ZmhzVzhOTEFNYm1VNEgyMGFnYnc?oc=5",
-      "summary": "Beijing Sees Opening in U.S. Trade War After Court Blunts Trump’s Tariff Weapon&nbsp;&nbsp;WSJ",
-      "published": "2026-02-23T08:00:00+00:00",
-      "source": "WSJ (via GNews)",
-      "groups": [
-        "Geopolitics",
-        "Global Finance"
-      ],
-      "matched": [
-        "Trump",
-        "tariff",
-        "trade war"
-      ],
-      "big": true,
-      "id": "09944af2b4eaabcd"
-    },
-    {
-      "title": "Tariff-Driven Shifts Continue to Shape Asia’s Manufacturing Activity - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQ0dydEl3MHFuanNIMUxoSm14YTRnT3JfeWFXdkpwX1kyOGNsVHVZX1E0djFDV3RZS2xsUlNERmNyMTI0ODloSWZOelgzWkNrQ0thNXRXQ0JER2xQUFZhOURPb2NZVDdLZEVhOWFTUUJUZ3cwYUNHVVEtTTZ6ZjZDSF8yUTU5WFIxX2pLWjV1ZzR0UVMwN2w2UmliS0NYQUxZN0tfZ1FBaw?oc=5",
-      "summary": "Tariff-Driven Shifts Continue to Shape Asia’s Manufacturing Activity&nbsp;&nbsp;WSJ",
-      "published": "2025-11-03T08:00:00+00:00",
-      "source": "WSJ (via GNews)",
-      "groups": [
-        "Global Finance"
-      ],
-      "matched": [
-        "tariff"
-      ],
-      "big": false,
-      "id": "2fd258757c6b512e"
-    },
-    {
-      "title": "Trump’s Big Tariff Task in Asia Is to Close the Deal - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE14cTZJUDU4UXRnRjFBQzhCbUdNSmlBZnpoUHp1elltOF9xek4zcUt2YlIteGJtMk51d2Rwc2VkUlREOUtSdnBpenFNYUM3d2RJS0FDbFhzRWNwM2xFZzd2ZGU0LWFXMXZlOHJESGYxS3EtSHRRNGc?oc=5",
-      "summary": "Trump’s Big Tariff Task in Asia Is to Close the Deal&nbsp;&nbsp;WSJ",
-      "published": "2025-10-28T07:00:00+00:00",
-      "source": "WSJ (via GNews)",
-      "groups": [
-        "Geopolitics",
-        "Global Finance"
-      ],
-      "matched": [
-        "Trump",
-        "tariff"
-      ],
-      "big": false,
-      "id": "604c03a285492588"
-    },
-    {
-      "title": "Trump’s Fresh Tariff Assault Threatens China’s Fragile Economy - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOa1ZPYTZVOFJQY2lnWWkxaXBGWUJHejZ5S0VBUTBHTVNQS2J2ZE9wWWhFYkM4Rzhac1Y5QzVJS2syWDhORXpjbHRfaDRYeS11UlRWRHNxWE41d0oyVExVNG9lTVhWSTdhTnZvWUFlS1haeFp6RWE4LVJjWENPTmc1ZzFiWDBTNkU5dlpOOTNRa2poYXNuUjhYT1JZeWhOY3oyWTZxZlh3?oc=5",
-      "summary": "Trump’s Fresh Tariff Assault Threatens China’s Fragile Economy&nbsp;&nbsp;WSJ",
-      "published": "2025-10-12T07:00:00+00:00",
-      "source": "WSJ (via GNews)",
-      "groups": [
-        "Geopolitics",
-        "Global Finance"
-      ],
-      "matched": [
-        "Trump",
-        "tariff"
-      ],
-      "big": false,
-      "id": "e691f4fba227f556"
-    },
-    {
-      "title": "A Guide to Shopping Online After De Minimis Tariff Rule Ends - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORkltZU1oeGhuaTd1d01PNm5INDhOZFJLVGI5cGJsVHRGVXl6UGxvaWdILU9sdjE2UEhXOVBEd01fZS1UNGF0ekQ0TWVaMC0wcVlrNmRpUi00Z21PQjU5WHJOYUtjX3g5dlVoeW1DT0JQVkxCMEtQck8yTTV5eHUyT2kzX2dpM2lBdXRDbQ?oc=5",
-      "summary": "A Guide to Shopping Online After De Minimis Tariff Rule Ends&nbsp;&nbsp;WSJ",
-      "published": "2025-08-29T07:00:00+00:00",
-      "source": "WSJ (via GNews)",
-      "groups": [
-        "Global Finance"
-      ],
-      "matched": [
-        "tariff"
-      ],
-      "big": false,
-      "id": "6974790c30470f0d"
-    },
-    {
-      "title": "Stryker Lifts Guidance on Improving Tariff Outlook - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQN3lieXlXaGhlTDhVX2pMNVZ0bFhnT0hoOXBUVHp3VVRwak9fTUh6eXBDZzBmN2dtSGhzbkZQS091QzQxbWFpZUhrMXZjNFlPZDNVSGJTTGZqR0otWkRtWVBVOXNRTjdyckhwMVVhY1I3NjhjcFZXd04wSGxlc0t5bFo0RGUxMnpfdEpGWTJMdmNpeTEyME52S0NEVjA0UQ?oc=5",
-      "summary": "Stryker Lifts Guidance on Improving Tariff Outlook&nbsp;&nbsp;WSJ",
-      "published": "2025-07-31T07:00:00+00:00",
-      "source": "WSJ (via GNews)",
-      "groups": [
-        "Global Finance"
-      ],
-      "matched": [
-        "outlook",
-        "tariff"
-      ],
-      "big": false,
-      "id": "69c32c32f31aa4cd"
-    },
-    {
-      "title": "Trump’s Trade War Sends Chill Through Southern California Port Economy - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOY2kybmRDN3NsSDBmSEFBaXAtd3llTlJhSm5Sa3BLTzNvXzc3MHNjTldzYVBMN1JnX2JOa3RZMUt4ZS1Eb3dxMmNLbEF2U0FteHVjUTRkdEZMZXVzd09DVHNmVU5pUjg1V2tJMG96MTFHTDdNNXNZTk5RaWlSVE9JSnhhaVM?oc=5",
-      "summary": "Trump’s Trade War Sends Chill Through Southern California Port Economy&nbsp;&nbsp;WSJ",
-      "published": "2025-05-25T07:00:00+00:00",
-      "source": "WSJ (via GNews)",
-      "groups": [
-        "Geopolitics",
-        "Global Finance"
-      ],
-      "matched": [
-        "Trump",
-        "trade war"
-      ],
-      "big": true,
-      "id": "afd0eb585a3e9dec"
-    },
-    {
-      "title": "Trump’s Planned 100% Hollywood Tariff on Films Produced Overseas Rattles Studios and Streamers - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYmlYT1Z2UFBsUG1OQVNkWnJ4SzZJZjE3MzJDNVpybFFLRkFoMnlRS1U4SGpRd2t0M3hqVmRJeUVESFk4cl9uZFREZDZHSlV2YVVJc1B2dDhfeDkwTURoRTNTdHVwaGI2cWJiUG5Vbl9ocDlwUm83UDVkZk1wMEZKQVRQZHF5Y3Q1NUt2dWNUX0NKYkRGOVVnb3RWOA?oc=5",
-      "summary": "Trump’s Planned 100% Hollywood Tariff on Films Produced Overseas Rattles Studios and Streamers&nbsp;&nbsp;WSJ",
-      "published": "2025-05-05T07:00:00+00:00",
-      "source": "WSJ (via GNews)",
-      "groups": [
-        "Geopolitics",
-        "Global Finance"
-      ],
-      "matched": [
-        "Trump",
-        "tariff"
-      ],
-      "big": false,
-      "id": "4ac2c7ca62fc4830"
-    },
-    {
-      "title": "Warren Buffett, Mum So Far on the Trade War, Steps Up to the Mic - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWER1WlVRMkhWWVVOZ1dPZHlCdFU2WkpwZVYtdjRpR1hyUHVHVklyNlhITXlGekp2Q0pHT3k3b2Y0aEJxYnI5VVQwdjAxWWJVbHYxbkllcWRDTkpfVVNTeTBmRVpKSHFIb2VmYWxSLW9Cd1RQWkhtZHBrVkVGWDNFVGh5UFptNGJEMjJnYg?oc=5",
-      "summary": "Warren Buffett, Mum So Far on the Trade War, Steps Up to the Mic&nbsp;&nbsp;WSJ",
-      "published": "2025-05-02T07:00:00+00:00",
-      "source": "WSJ (via GNews)",
-      "groups": [
-        "Geopolitics",
-        "Global Finance"
-      ],
-      "matched": [
-        "trade war"
-      ],
-      "big": true,
-      "id": "8979881705d6dac0"
-    },
-    {
-      "title": "Opinion | Jerome Powell’s Oh So Lucky Trade War - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQ05rVkltSHZXdEtiZG9qX1F5TEdfemtDTGtBX1RIRUFfNUpweDhCTEZiWDQydWF3aTh0dnBVZEdkdm10S2J6RTBrX3NtQVNoZENmcVJ1TENyR00xdEYxSWdJUnFKeGw5VnZwUlJpWHFWVmNQa2pqd3NYdWhOX3RKS0lsN1BaUW9xZGx3ZnhRcF9la3lVVHhwS19ZX2hWUTZGQVM4SnVn?oc=5",
-      "summary": "Opinion | Jerome Powell’s Oh So Lucky Trade War&nbsp;&nbsp;WSJ",
-      "published": "2025-04-24T07:00:00+00:00",
-      "source": "WSJ (via GNews)",
-      "groups": [
-        "Geopolitics",
-        "Global Finance"
-      ],
-      "matched": [
-        "Jerome Powell",
-        "trade war"
-      ],
-      "big": true,
-      "id": "0b11d64623b434a6"
-    },
-    {
-      "title": "Indonesia’s Central Bank Holds Amid Rupiah Wobbles, Tariff Concerns - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQN3QxZTFIZVdhME9jNExQTGszS05ROTNEZk8zdEJJTE84R0tWSkM4UU1mR25YR0I1OWdqbFJRZjUzblpvOFJJMEVMd0lZQlBscDZuRVBwSnRXenVmVzA4SWdaRU16OU9VV1p2Nmxoclh3YlBWbVY2cjd6el8tV2NqcHlUWENUYWYyZ0N5S182TFdNdlQwMjU5X1NuLXlmUHdKMHhNWGJqMjNFUnZZazBlRlBSdUZiTWgwNGc?oc=5",
-      "summary": "Indonesia’s Central Bank Holds Amid Rupiah Wobbles, Tariff Concerns&nbsp;&nbsp;WSJ",
-      "published": "2025-04-23T07:48:47+00:00",
-      "source": "WSJ (via GNews)",
-      "groups": [
-        "Global Finance",
-        "Macro / Economy"
-      ],
-      "matched": [
-        "rupiah",
-        "tariff"
-      ],
-      "big": true,
-      "id": "16264142bfcbebb4"
-    },
-    {
-      "title": "Why World Leaders Are Pulling Their Punches in the Trade War - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeHJIajNzT2ZaVkF2NkQyRHAxRFE3OEJEam1oZnZLMl9UaUZBUVU4amR2emVGdUdqd005VF9uXzZoNUp0Z3V6a0xFeHQzTFdUTHlEMUZkQzdCZVl5eEVNQjBhNmRfT0l0Y0FlZVFTZWl3UTZiRXVaMnVrQjhsLWt3akxjU0V4UFZDcjhKZ21Va19KWkp5NWk2VmZRemtULTRBWktqUjlB?oc=5",
-      "summary": "Why World Leaders Are Pulling Their Punches in the Trade War&nbsp;&nbsp;WSJ",
-      "published": "2025-04-18T07:00:00+00:00",
-      "source": "WSJ (via GNews)",
-      "groups": [
-        "Geopolitics",
-        "Global Finance"
-      ],
-      "matched": [
-        "trade war"
-      ],
-      "big": true,
-      "id": "d36872d2e3eb17c8"
-    },
-    {
-      "title": "Amazon Is Better Prepared for the Trade War Than Investors Think - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBELWF6Q050aTlVeUczZUUtQW5mblJfamoyaTVKMUlMTVBCY2dnekNBWThxZzRoLWtWWUlOTEZsdVF3aU40RkYtdGhVNzZiQUV1bDlOY21Wc0JtSVlWNkhjT3NDRUhKbGpDWlNBejJSN1ZHbDRK?oc=5",
-      "summary": "Amazon Is Better Prepared for the Trade War Than Investors Think&nbsp;&nbsp;WSJ",
-      "published": "2025-04-18T07:00:00+00:00",
-      "source": "WSJ (via GNews)",
-      "groups": [
-        "Geopolitics",
-        "Global Finance"
-      ],
-      "matched": [
-        "trade war"
-      ],
-      "big": true,
-      "id": "ba442737ee5c7cac"
-    },
-    {
-      "title": "Trump Transforms Tariff War Into High-Stakes Showdown With China - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBOUkhNbmpLV3N4bDl4YmVXdEMzSzFRTGhONkU0eUZFTUFqWGNlb3ZfVC0zTmFiMUxrZTdCbUpUYnhzWHNNNEYwR3Fmc1lSRmtUY21EWG1JaEl1TzdjNmI5bl90NzdSSXNNSFlmZzUtalhmN0k0TWl1dQ?oc=5",
-      "summary": "Trump Transforms Tariff War Into High-Stakes Showdown With China&nbsp;&nbsp;WSJ",
-      "published": "2025-04-10T07:00:00+00:00",
-      "source": "WSJ (via GNews)",
-      "groups": [
-        "Geopolitics",
-        "Global Finance"
-      ],
-      "matched": [
-        "Trump",
-        "tariff"
-      ],
-      "big": false,
-      "id": "00ca295290ffbfed"
-    },
-    {
-      "title": "Why Indonesia’s sinking rupiah is a flashing alarm for its $1.4tn economy - Al Jazeera",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWU1JM29YNXBmQm9MTkE4bHlPLXQ4YnQ4bmw3cXdJa2hmV1NJWDJHcEpibl9ObTNsdkMwNmQyUUQ2elg3UjRyaWxVM3g5TThrOGwzN0FEQWJMdjdqNVJxcUtHUXFVcHFkSUJjbzNGb09kMklhTmcxandJXzlGdHhhNXRVSWRzWTY5R09xUXFGTTZWUXhGbERtMDJISDJvTWJVVTR4Y0ROX1A3c3JwWXdoatIBtgFBVV95cUxNNnZiNGVOWEFXQjF5MVZYYVN3LWY1T204STRfVGZoZmJ4amRuVUlZYi1aUHUyTjhCa2E5VG9LS00zN3hCWE9uRW4xMGZJWjZkNmNQcUxvRHh2bjNrSVBvd2xVS0prcy1rMElUZ3A3SjNkeHhpRXowY2UzMXl3eFRtWUZmU2U3eTNGUzdJOVJlTzVLeGQ2U2VUVHk5UUYwT1RLQ1MzZUJrTmlfNTZabGNkbklaZVBfdw?oc=5",
-      "summary": "Why Indonesia’s sinking rupiah is a flashing alarm for its $1.4tn economy&nbsp;&nbsp;Al Jazeera",
-      "published": "2025-04-08T07:00:00+00:00",
-      "source": "Financial Times (via GNews)",
-      "groups": [
-        "Macro / Economy"
-      ],
-      "matched": [
-        "rupiah"
-      ],
-      "big": true,
-      "id": "6e4c60ab20218106"
-    },
-    {
-      "title": "How Are Trump’s Tariff Rates Calculated? - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOX3IzQzlXWUdpQW52Ui1Ic0lKbHpSeDlMc094NFZYaFhDWUZIT3kxdmdocmhnNDF4Znh6NUJxVUhZc2dHOWc3MnN1NzF3SUN0aW53OUJoMWc3Z0pBWWhrNkNwTUdTM3FUalA0YUZBT2xfVzQ4ODdUM1IxQjBFTVdJMC10WHo4dHNIdVFz?oc=5",
-      "summary": "How Are Trump’s Tariff Rates Calculated?&nbsp;&nbsp;WSJ",
-      "published": "2025-04-03T07:00:00+00:00",
-      "source": "WSJ (via GNews)",
-      "groups": [
-        "Geopolitics",
-        "Global Finance"
-      ],
-      "matched": [
-        "Trump",
-        "tariff"
-      ],
-      "big": false,
-      "id": "127b269071ef0e30"
-    },
-    {
-      "title": "Trump Plans to Impose 25% Tariff on Imported Vehicles - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPX2R1UndQcDR1alZEbEo3UmlremJZS3FYamNrekVjOE94NlA0ODZKcEtWbzR4dmVubXZpQXJnTlFhaWdpUmpsaGMxVUN1Q1RSRWtBdDRsMTRsaE5VblJOV3ZZZlBuN2p0WUpLZ0J6cUU3OE9WbjhQQmxTNXd6bF9GZzlvY0FLV0FydC1kMV80OA?oc=5",
-      "summary": "Trump Plans to Impose 25% Tariff on Imported Vehicles&nbsp;&nbsp;WSJ",
-      "published": "2025-03-27T07:00:00+00:00",
-      "source": "WSJ (via GNews)",
-      "groups": [
-        "Geopolitics",
-        "Global Finance"
-      ],
-      "matched": [
-        "Trump",
-        "tariff"
-      ],
-      "big": false,
-      "id": "e56ec68ca67e4fd3"
-    },
-    {
-      "title": "U.S. Tariff Increases to Slow Global Economy, Boost Inflation, OECD Says - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTUh0emdEemVFVWFVaXBIWVpEVFhmNzVsdUtULXoxeGN1MG5DZUV4d0YwYzgyOFVfOUpIbU9OTUMtVFZidjUxUXByUEg4TlcxUzFSaW45bndDU3FwU2ZyZkMtaFFhMHBrMS1MQjNxOUpMRmhEbHVlOHNVMS1xZlJaU0hYZEVzbElCV254cktNa1JPb2gxSkhISEhkTlhWZ0NZMDFaUExlV19oemFUOGNhOHNCQQ?oc=5",
-      "summary": "U.S. Tariff Increases to Slow Global Economy, Boost Inflation, OECD Says&nbsp;&nbsp;WSJ",
-      "published": "2025-03-17T07:00:00+00:00",
-      "source": "WSJ (via GNews)",
-      "groups": [
-        "Global Finance"
-      ],
-      "matched": [
-        "tariff"
-      ],
-      "big": false,
-      "id": "f17e556ef9943f5a"
-    },
-    {
-      "title": "Big Retailers’ Hardball Tariff Playbook: Haggle, Diversify, Raise Prices - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVklTQ2tfNUppQmZlVTFRUFYzZTZWYXdVMlhyZW8zRVA2dnFtQXcycDVpQTVMRE15LUl6XzVWWktRcy1EMG9La3I4eE1SODZwdUFtOWVsZDlpWVpPRXM5al9DYklNbU1MN0FuSjFaNklTa1k0YXlEWExnZ2lZb1ZBN0ZXZ3FneGZ3V3RhcUVKV0c0VHM0dEFhNU84MEt5dw?oc=5",
-      "summary": "Big Retailers’ Hardball Tariff Playbook: Haggle, Diversify, Raise Prices&nbsp;&nbsp;WSJ",
-      "published": "2025-03-16T07:00:00+00:00",
-      "source": "WSJ (via GNews)",
-      "groups": [
-        "Global Finance"
-      ],
-      "matched": [
-        "tariff"
-      ],
-      "big": false,
-      "id": "c83ffe20a8096e72"
-    },
-    {
-      "title": "Opinion | How Do You Like the Trade War Now? - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORmcxWEgxekROVFl3SzhRNDlKZFlWaGZuZ283V3o0X1pHT2w0eWJpa1VoNUJZeEFBUE5LLU9TcXpBUU5FTkdtbmZGWHZvbWFIb09KSXp1LW5Uem9KVzdqTFVRQUhTcGp3YkprTkhpVmZIc2hISzhJWXdhNTlRWV9vd3ZyeXU5Ykpnejh2Zw?oc=5",
-      "summary": "Opinion | How Do You Like the Trade War Now?&nbsp;&nbsp;WSJ",
-      "published": "2025-03-11T07:00:00+00:00",
-      "source": "WSJ (via GNews)",
-      "groups": [
-        "Geopolitics",
-        "Global Finance"
-      ],
-      "matched": [
-        "trade war"
-      ],
-      "big": true,
-      "id": "fe5d93f362880635"
-    },
-    {
-      "title": "Trump’s Golden Age Begins With a Brutal Trade War - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQR2NJQmtreXpxcEVTM002aExmcmxNS2pKZE9fNWFWam9KZHpxU3R4aUlDbnlNRmRFQ2JYN0IyR0wxbUg3UE5tRTJCRG16Y3BHeFZVYjZ6Z0JnZ2hROUIyaTk1WTNmSWRFMWdsY3M4Zk5zc1ZfdEtOMkxVSWhVOGlPemtGMl9pUVZIT19acEhVOGhaS29ueXc?oc=5",
-      "summary": "Trump’s Golden Age Begins With a Brutal Trade War&nbsp;&nbsp;WSJ",
-      "published": "2025-03-06T08:00:00+00:00",
-      "source": "WSJ (via GNews)",
-      "groups": [
-        "Geopolitics",
-        "Global Finance"
-      ],
-      "matched": [
-        "Trump",
-        "trade war"
-      ],
-      "big": true,
-      "id": "f2ad8d67b41273d7"
-    },
-    {
-      "title": "China’s Strategy in Trade War: Threaten U.S. Tech Companies - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBsNWlwNWN2WjUzU0VLcjRFeV9zbHJHdUdEVTZiV3dYT3BBSUxwajViRXRqdmZ0cDNnTVpwOElPRFJyd0o4MjRkV3dEQ3d1SF85UUVsWFAtR1VNZUJVTktTVU1XNjJTNFlW?oc=5",
-      "summary": "China’s Strategy in Trade War: Threaten U.S. Tech Companies&nbsp;&nbsp;WSJ",
-      "published": "2025-02-10T08:00:00+00:00",
-      "source": "WSJ (via GNews)",
-      "groups": [
-        "Geopolitics",
-        "Global Finance"
-      ],
-      "matched": [
-        "trade war"
-      ],
-      "big": true,
-      "id": "488fcbc4fc9cc5ed"
-    },
-    {
-      "title": "Indonesian central bank holds rates steady, rupiah hits fresh four-month low - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYlhBUmJwSnhfLW4ydmdxbjhfNFlyR1kyaEc1QTdEZXgydUR3UFVIekhoa3NPNUYza0hBUHhsRTJRTHlwal9sclNLanZrMU1zU2E2aHR3SkJqdzFfUlo0cDF6UlJVTXlsaXNoVURUSkNFckt4QWRRMnVmdUZTUGhIdk1IUkFJNE5LNDZpLWxBWkxDQUdNVXM3MGhYcW0tZmRYR0F1dERYWmtPUi16T0VVTkVnelJjLXU5ZUFIY0MzSDVhQQ?oc=5",
-      "summary": "Indonesian central bank holds rates steady, rupiah hits fresh four-month low&nbsp;&nbsp;Reuters",
-      "published": "2024-12-18T08:00:00+00:00",
-      "source": "Reuters – Indonesia",
-      "groups": [
-        "Macro / Economy"
-      ],
-      "matched": [
-        "rupiah"
-      ],
-      "big": true,
-      "id": "e7d1869bf850200b"
-    },
-    {
-      "title": "Vietnam Won Big in Donald Trump’s First Trade War. Now, It’s a Target. - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBTNE03NE0zYTRIQkI5LW1DWGpWcWVCQTluT2lEVE5zNVQ4ajg4T0tZR2NqUFk0cHlxMTItSG9ENXdxN0ZXUS1CQnlzUjkydnlPYS1SSG9aS1NGYWlIU0FVTHBrN01WOWNNdDE4aWlkSFQyMlZ4d1pPdk9rUEpMdw?oc=5",
-      "summary": "Vietnam Won Big in Donald Trump’s First Trade War. Now, It’s a Target.&nbsp;&nbsp;WSJ",
-      "published": "2024-12-16T08:00:00+00:00",
-      "source": "WSJ (via GNews)",
-      "groups": [
-        "Geopolitics",
-        "Global Finance"
-      ],
-      "matched": [
-        "Trump",
-        "trade war"
-      ],
-      "big": true,
-      "id": "785e5eeb385dcfc4"
-    },
-    {
-      "title": "China Coped With Trump’s First Trade War. A Second One Will Be Tougher. - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPY0Zzd2dmSHlEZ2RlYWRjRzA1Q0pPOWJiV3luMXdua3pKQ3g4M2lqUURFTS1mTTRVU0F4OW9jbTBRLTNPSVNPRDRFeTJuU1paZDZUeFlUd2VmdXFJNHpMZkZFYVY1elYwZlhqeWljTEx4SDBTc2ZnUFNCQUlUeTRJRi01Wk1sQ1drSmk1dHhwdDNYbXJZLVZZT2lWeGRZenkxZUg3RzVIR2cxQ0c4MmVCeA?oc=5",
-      "summary": "China Coped With Trump’s First Trade War. A Second One Will Be Tougher.&nbsp;&nbsp;WSJ",
-      "published": "2024-11-15T08:00:00+00:00",
-      "source": "WSJ (via GNews)",
-      "groups": [
-        "Geopolitics",
-        "Global Finance"
-      ],
-      "matched": [
-        "Trump",
-        "trade war"
-      ],
-      "big": true,
-      "id": "2adcbb6b9bf654f3"
-    },
-    {
-      "title": "Most, but not all, emerging markets have overcome high inflation - The Economist",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdXBhak9DS3lsT1hzUmpEVXpHZkIxN3F3dGI3NmFRNS0tWnowYTJzWFNlalI5a2tqbndFQ0N0M1JNX3pDcVdhMXVkYkZwbmlxMEFuNFlFN1VKNGpyWW1LRXdJUUE5cnpoNEl2eXVSTDh0SDZ2RGlrQk1tOVFsQ3J3bU1ETDByX0VwZWN5WmVBUjJlbXlsMXhMajRlWmpzYzZsV1hIcWZpVl95QlVuMzZ2ajhLNEo?oc=5",
-      "summary": "Most, but not all, emerging markets have overcome high inflation&nbsp;&nbsp;The Economist",
-      "published": "2019-10-10T07:00:00+00:00",
-      "source": "The Economist (via GNews)",
-      "groups": [
-        "Global Finance"
-      ],
-      "matched": [
-        "emerging market"
-      ],
-      "big": false,
-      "id": "b6e8ee3fd96f0eab"
-    },
-    {
-      "title": "Prabowo Subianto’s campaign for president in Indonesia is half-hearted - The Economist",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeFRtLWpaektxSnJvR19NOFVvM3NzMEtlcklvalFpdXNFZW1KRXRabVFyTHVGclpaX3dQdUprd3ZDaXZnenVwTmVUSnNOdGxFWDZfNEppNmpzczNKOG5abzl4Si0wVTB1Q2doTXpHcjdUaVR1TnEyZFN5bkQ0ZXNtVTZhRlJHeVEyMFFXbzBfTHljd1BCVDc4ZXdQRFJQdzA1TGZNbFdmOUJadlBPdGVMRw?oc=5",
-      "summary": "Prabowo Subianto’s campaign for president in Indonesia is half-hearted&nbsp;&nbsp;The Economist",
-      "published": "2019-04-04T07:00:00+00:00",
-      "source": "The Economist (via GNews)",
-      "groups": [
-        "Government / Policy"
-      ],
-      "matched": [
-        "Prabowo"
-      ],
-      "big": false,
-      "id": "38ac7e5d0b426e99"
     }
   ]
 }

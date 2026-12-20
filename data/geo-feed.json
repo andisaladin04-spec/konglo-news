@@ -1,7 +1,82 @@
 {
-  "updated": "2026-12-20T16:18:01.887247+00:00",
+  "updated": "2026-12-20T20:12:54.401654+00:00",
   "count": 150,
   "items": [
+    {
+      "title": "Sengketa Iran Gagalkan RUU Pertahanan AS, Gaji dan Alutsista Tertahan",
+      "link": "https://www.cnnindonesia.com/internasional/20261220195306-134-1441165/sengketa-iran-gagalkan-ruu-pertahanan-as-gaji-alutsista-tertahan",
+      "summary": "Pemungutan suara prosedural atas RUU kebijakan pertahanan Amerika Serikat (AS) senilai US$1,15 triliun atau sekitar Rp21.175,12 triliun gagal lolos di Senat.",
+      "published": "2026-12-20T20:00:05+00:00",
+      "source": "CNN Indonesia",
+      "groups": [
+        "Government / Policy"
+      ],
+      "matched": [
+        "UU "
+      ],
+      "big": false,
+      "id": "9e033207c010a9bc"
+    },
+    {
+      "title": "Jelang Vonis Kuota Haji, KPK Yakin Hakim Objektif Cermati Fakta Hukum",
+      "link": "https://www.cnnindonesia.com/nasional/20261220160702-12-1441127/jelang-vonis-kuota-haji-kpk-yakin-hakim-objektif-cermati-fakta-hukum",
+      "summary": "KPK meyakini majelis hakim Pengadilan Tipikor Jakarta akan mencermati secara objektif fakta hukum persidangan dugaan korupsi kuota haji tambahan 2023-2024.",
+      "published": "2026-12-20T18:45:08+00:00",
+      "source": "CNN Indonesia",
+      "groups": [
+        "Government / Policy"
+      ],
+      "matched": [
+        "KPK"
+      ],
+      "big": false,
+      "id": "b11efeea127f5e83"
+    },
+    {
+      "title": "Bipartisan compromise clears US spy powers renewal, heads to Trump’s desk",
+      "link": "https://www.aljazeera.com/news/2026/12/20/bipartisan-compromise-clears-us-spy-powers-renewal-heads-to-trumps-desk?traffic_source=rss",
+      "summary": "US Senate approves FISA renewal, extending spy powers amid heated debates over privacy and national security concerns.",
+      "published": "2026-12-20T17:55:17+00:00",
+      "source": "Al Jazeera",
+      "groups": [
+        "Geopolitics"
+      ],
+      "matched": [
+        "Trump"
+      ],
+      "big": false,
+      "id": "edc75d46da8f9af6"
+    },
+    {
+      "title": "Legislator usulkan neraca pembangunan untuk setiap desa",
+      "link": "https://www.antaranews.com/berita/5930042/legislator-usulkan-neraca-pembangunan-untuk-setiap-desa",
+      "summary": "Anggota Komisi II DPR Azis Subekti mengusulkan penyusunan neraca pembangunan desa yang mencatat seluruh program ...",
+      "published": "2026-12-20T16:58:38+00:00",
+      "source": "Antara News",
+      "groups": [
+        "Government / Policy"
+      ],
+      "matched": [
+        "DPR"
+      ],
+      "big": false,
+      "id": "7990c388da8034c5"
+    },
+    {
+      "title": "Menbud: Inovasi digital jadikan budaya relevan bagi generasi muda",
+      "link": "https://www.antaranews.com/berita/5930024/menbud-inovasi-digital-jadikan-budaya-relevan-bagi-generasi-muda",
+      "summary": "Menteri Kebudayaan Fadli Zon mengatakan inovasi digital salah satu cara menjaga relevansi kebudayaan Indonesia di ...",
+      "published": "2026-12-20T16:20:26+00:00",
+      "source": "Antara News",
+      "groups": [
+        "Government / Policy"
+      ],
+      "matched": [
+        "menteri"
+      ],
+      "big": false,
+      "id": "a1910205ee831284"
+    },
     {
       "title": "Wamenpar nilai pameran Beautiverse Sanur perkuat wisata kebugaran",
       "link": "https://www.antaranews.com/berita/5930021/wamenpar-nilai-pameran-beautiverse-sanur-perkuat-wisata-kebugaran",
@@ -1372,6 +1447,22 @@
       "id": "df9eed4924456c97"
     },
     {
+      "title": "BI Naikkan Suku Bunga Jadi 6,25 Persen, Rupiah Melemah ke Rp 18.415 per Dolar AS - Batamtoday.com",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdGd2V2tMWUZYX0h3aDVVbWZuSGZHR1paekF3eG5ueGFXbHVoUmdGU1VoSGdPbzdia09CWVYwZmNrdEt4OGx2Umt3ZXdVeTgyOE1yMXhsSExWbGFCOUoxVkRUTjBGREZVMWRpNlM4M1piMzlpZ0RxYWRJRFVoSk9jd0VCbVF5QUZnb3NLMTFIMDllNzJycGl1T1R6eVFBNG5WYXdrcENGLVk?oc=5",
+      "summary": "BI Naikkan Suku Bunga Jadi 6,25 Persen, Rupiah Melemah ke Rp 18.415 per Dolar AS&nbsp;&nbsp;Batamtoday.com",
+      "published": "2026-12-18T06:34:14+00:00",
+      "source": "GNews – BI rate rupiah",
+      "groups": [
+        "Macro / Economy"
+      ],
+      "matched": [
+        "rupiah",
+        "suku bunga"
+      ],
+      "big": true,
+      "id": "d9d8b7bbe105c37c"
+    },
+    {
       "title": "Crypto thefts soar past $9bn to new high, researchers say",
       "link": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
       "summary": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
@@ -1433,6 +1524,39 @@
       "id": "49687c54f0189e6b"
     },
     {
+      "title": "What's happening to UK interest rates and what does it mean for mortgages?",
+      "link": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss",
+      "summary": "The interest rate set by the Bank of England affects mortgage, loan and savings rates for millions.",
+      "published": "2026-12-17T13:43:08+00:00",
+      "source": "BBC Business",
+      "groups": [
+        "Global Finance"
+      ],
+      "matched": [
+        "Bank of England",
+        "interest rate"
+      ],
+      "big": false,
+      "id": "b57d83f77c9c4c7b"
+    },
+    {
+      "title": "Bank Indonesia Naikkan BI Rate Jadi 6,25%, Siapkan Langkah Tambahan Jaga Rupiah - Stapo.id",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5BNnVPcTh2YWZ1c3NCVXZPakM2V2xtZC1ZSVNWRTVHNmlyemM2a1NCREh2UVZLcS1fZDZSaHB3emlmakV0OEdNTE5DaXdRc2ZOUzhQbGNUaWRjbS1MZ1ltMg?oc=5",
+      "summary": "Bank Indonesia Naikkan BI Rate Jadi 6,25%, Siapkan Langkah Tambahan Jaga Rupiah&nbsp;&nbsp;Stapo.id",
+      "published": "2026-12-17T00:31:26+00:00",
+      "source": "GNews – BI rate rupiah",
+      "groups": [
+        "Macro / Economy"
+      ],
+      "matched": [
+        "BI rate",
+        "Bank Indonesia",
+        "rupiah"
+      ],
+      "big": true,
+      "id": "aa8f8578403b2a77"
+    },
+    {
       "title": "BI Rate Jadi 6,25% di Pengujung Tahun, Bagaimana Prospek Suku Bunga pada 2027? - Bisnis.com - Ekonomi",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNaGo2TzNSV29mbnJ1Z0xLeDdRUGFhQnI2ZlJ1c1I2dXR6WTRPY0tuT0s4QWNYOEI5QnJiUldQRmlUNzVrcDg0bUtScWxUNDJlNUc3b29tTWhkbnVRV0xBYkxadklpNDNuUVZSMmRuYm54N1RtSXJ0T21xUEJiT3FYZkNXWWpqTFE3RkNpUGtWYWFUWGdBd2ZfNURWYlBWOFZGV2NlVnppT09Lc0FyU2Q4ZENPOEoweW4wSHpwdlhJMmc5Wk0?oc=5",
       "summary": "BI Rate Jadi 6,25% di Pengujung Tahun, Bagaimana Prospek Suku Bunga pada 2027?&nbsp;&nbsp;Bisnis.com - Ekonomi",
@@ -1449,246 +1573,167 @@
       "id": "75fad6b378af22dd"
     },
     {
-      "title": "BI Rate Naik Jadi 6,25%, Rupiah Masih Tertekan dan Ancaman Pengetatan Berlanjut pada 2027 - Aktual.com",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUWs1RGVhMzhtMmJ4NmZ5QUs5dzVFcVFvdDN2ZWNwVXBiNVlWVzczYms4QkJvM3NhaXQ2Rmo2U19FTEs2MEsyUk05UEFXODIxLTBldnlZM0cyS3lHTzFZcGc5M190SDFfOU90UFFBTWJjcDd0UDAtanFlcjcyZ0tISHpsLUxEU1Q1YWJld3NWX0JFcEZKTHY3YVd0VTJ4eTVuZHZFYTlxWnhsdw?oc=5",
-      "summary": "BI Rate Naik Jadi 6,25%, Rupiah Masih Tertekan dan Ancaman Pengetatan Berlanjut pada 2027&nbsp;&nbsp;Aktual.com",
-      "published": "2026-12-16T12:00:47+00:00",
-      "source": "GNews – BI rate rupiah",
-      "groups": [
-        "Macro / Economy"
-      ],
-      "matched": [
-        "BI rate",
-        "rupiah"
-      ],
-      "big": true,
-      "id": "b10f64789bc16fb4"
-    },
-    {
-      "title": "Rupiah dan Inflasi jadi Alasan BI Kerek BI Rate ke 6,25% - Bisnis.com - Ekonomi",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOODVBMDBXRHh2a3gtaXVKaDUtOFNFZGVVY1Rmdkd5c29reVlXQXBHLVJEdWk5ZUNKbXVxRDVMX0NWX1BLcklnU3h2M1RRLWRZRGdUX0xhZkN2QjJzUFBmSVRPSXZRc3pUYUlKbkZBbXpubURnVm9VVWdaalRLYnVLaFJEX0lTdElYVHVzUkYwbW15UGhyOFN6b2liSmx0ZXE5a3RqQkdvUUQ?oc=5",
-      "summary": "Rupiah dan Inflasi jadi Alasan BI Kerek BI Rate ke 6,25%&nbsp;&nbsp;Bisnis.com - Ekonomi",
-      "published": "2026-12-16T09:55:27+00:00",
-      "source": "GNews – BI rate rupiah",
-      "groups": [
-        "Macro / Economy"
-      ],
-      "matched": [
-        "BI rate",
-        "inflasi",
-        "rupiah"
-      ],
-      "big": true,
-      "id": "4a9b1bb83a926f70"
-    },
-    {
-      "title": "Bank Indonesia Tightens Again as Fed Rates, Dollar Pressure Rupiah - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPendXdmpEN3NveTdrUkh0ZlFlZTlIa0hybms3aFZSbzVfMjFsN3RkMkwzckZ2QnNUYkpFaHI2bXMxaE5QMC1lUWE1QXFCVTFaeUQtTzRfREpzajliaWV5Y0dwN012eDgzNGhIWmpLUHI1bU1ITXM4ekduM1h6UkRFaHlrSjRpT0IyUGhNR1RxdUcxQ0V3MnFnbmdmRFJUYVd0cVdxazVJRTZQaUR6ekNnOEZTc1Z3RWRIbmc?oc=5",
-      "summary": "Bank Indonesia Tightens Again as Fed Rates, Dollar Pressure Rupiah&nbsp;&nbsp;WSJ",
-      "published": "2026-12-16T09:44:00+00:00",
-      "source": "WSJ (via GNews)",
-      "groups": [
-        "Global Finance",
-        "Macro / Economy"
-      ],
-      "matched": [
-        "Bank Indonesia",
-        "Fed rate",
-        "rupiah"
-      ],
-      "big": true,
-      "id": "84e450246c796f19"
-    },
-    {
-      "title": "BI Siap Tempuh Langkah Hawkish Demi Jaga Rupiah dan Inflasi - Bloomberg Technoz",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONGtEc3RNUGZwb1NLOTBjeWJpS01KdnBfWC12ZjlPWDY0YldwLVNRRWZMYUFwLWdfSG1EYzZSbEJqbV9ZaER0UjJrU1JsMzZ2QXBjYThwUWJBc0FEdklhUlljMzdrLWZqeEQ4dVY2OVB3YjZPUm9NZzFfdWdZX3lRVzNCNGduTEdzWHRjcmxyTURsV2cxYU9pSjVVVzVKWUVWbXItYk42Q1YwT3REMVY2dQ?oc=5",
-      "summary": "BI Siap Tempuh Langkah Hawkish Demi Jaga Rupiah dan Inflasi&nbsp;&nbsp;Bloomberg Technoz",
-      "published": "2026-12-16T08:30:00+00:00",
-      "source": "GNews – BI rate rupiah",
-      "groups": [
-        "Macro / Economy"
-      ],
-      "matched": [
-        "inflasi",
-        "rupiah"
-      ],
-      "big": true,
-      "id": "b7c280f39fa58bb1"
-    },
-    {
-      "title": "Indonesia Hikes Key Rate to 6.25% After Rupiah Tests Record Lows - Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZVFhNmFaNWFaOEIxaDlieXlseWtvOXZEOE1uNkRuN3JYSGZkYVpGakl6TFdVa0JhbVdpbEl0bWpNWDhILW1xQ2otUWhFVUloeDh0dEtLWlhJR3dyN2lEZWt0T3VHWlJ0TDJxSV9ETTBoSXlia084VnZOMTNQSEpJbWpwWG1pZll1UW9ZYWozU3FZb1lXdkVCRGJRdWxiaHFQUk5lejdBN0t6UlFJRVNPN1JJdmM?oc=5",
-      "summary": "Indonesia Hikes Key Rate to 6.25% After Rupiah Tests Record Lows&nbsp;&nbsp;Bloomberg",
-      "published": "2026-12-16T08:25:15+00:00",
-      "source": "Bloomberg (via GNews)",
-      "groups": [
-        "Macro / Economy"
-      ],
-      "matched": [
-        "rupiah"
-      ],
-      "big": true,
-      "id": "1cf9304d56ebe8d9"
-    },
-    {
-      "title": "Keputusan BI Rate 6,25% Belum Masukkan Opsi Harga BBM Naik - CNBC Indonesia",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOS05USndlTlV6TDFOZENib1NrNHlLQVJIRWlVenFXMnFBeUNESzdQMzNIS19XdnloeGdnSTNlSjh3TkhPUEVka3JqOFNfX1ZZalF1LWhFOXVySTk5WnJEdzZIRXdKbVVjWElUcHZ4RHhzZEdPcHFodXJ4QjBaTmYwVFlmR2JMN21qaUtNQ2Njb3VUN3kxU1pNR0pWVjNGSEVyOWM0VEhhMXRsajNfeDV2U0piNVVBMDVLcXfSAb8BQVVfeXFMUEpoN1hlQTB1dVVvWmN2WUZ4bVZDRzJ4ZlFvNGJ4VGxjQ2xWMHg0aTJaM1hVc3BGWUJwVFRCMkdXc052b2NjbXR6bXZ1dVBKeWltdER3RmJXNUlNVjZ0ZHh6bmZnNkpweDdQVnVBd2FtV3JGcW1VTVJxUFR3cXd0eWtWQlJvMUFJem9RSDV5QVluUUhGUVgzX3NKQWxvVHVPbnVDQklaV3ZTNmY3YWZickhJNDFlb2otMXUxNjRKZVk?oc=5",
-      "summary": "Keputusan BI Rate 6,25% Belum Masukkan Opsi Harga BBM Naik&nbsp;&nbsp;CNBC Indonesia",
-      "published": "2026-12-16T08:09:55+00:00",
-      "source": "GNews – BI rate rupiah",
-      "groups": [
-        "Macro / Economy"
-      ],
-      "matched": [
-        "BI rate"
-      ],
-      "big": true,
-      "id": "1f2a3f7f5f84a0e3"
-    },
-    {
-      "title": "BI Rate Naik Lagi Jadi 6.25% - InvestorTrust",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1vanJsOFJqTzB4VkM1U3NPOXRsalJnblBRRHpfY0lXamFBbENOa2luWGNkYnQzUzhPSGNfWnZYN0htVEdXMzhJOF9aWTFkLVdZZ1g2cHFYQmdGclFtQ0dneG5uWFR5eXFJbEpVZWotM0dTdw?oc=5",
-      "summary": "BI Rate Naik Lagi Jadi 6.25%&nbsp;&nbsp;InvestorTrust",
-      "published": "2026-12-16T07:26:00+00:00",
-      "source": "GNews – BI rate rupiah",
-      "groups": [
-        "Macro / Economy"
-      ],
-      "matched": [
-        "BI rate"
-      ],
-      "big": true,
-      "id": "a78038285defba0c"
-    },
-    {
-      "title": "Indonesia central bank hikes rates again to support rupiah - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQT2lzVkhxZzdMdVI5Wm5FSGpJSFR4RDh4MjZPWVZJdFJsLWU0SUZraXBHS0FGRzRUSUF1ZDBuU3haLW5oWGU5UEZIMXdzNzd6NkZWWE9ESHA2RW1RZjJHejdzenJWOTNBNHRicE1lWlhreUViVlBqUnpralVWU3RaRXRCQUtDdUM2ck1xbHVGWDd6aXRnVDJ3Z0hjZmxQZGMt?oc=5",
-      "summary": "Indonesia central bank hikes rates again to support rupiah&nbsp;&nbsp;Yahoo Finance",
-      "published": "2026-12-16T07:25:00+00:00",
-      "source": "Reuters – Indonesia",
-      "groups": [
-        "Macro / Economy"
-      ],
-      "matched": [
-        "rupiah"
-      ],
-      "big": true,
-      "id": "3c41f72e4e5443f5"
-    },
-    {
-      "title": "New Normal Rupiah, BI Rate Diramal Baru Naik ke 6,5% pada 2027 - CNBC Indonesia",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZ3pKbGNnRExyMjF6VG1sWElESnRGa0NaSWtWWW1NRHBjVm13TU1zOHdMdk5sTzYydnQ0WWhxcXdTUHFPQXMzUUhYcmNpeG0zQ0ZuOXNTOFpzeXE1Qk5pNXE0eVltb3QwN2lZTHBsMHJtcElneG9LRnpaZlhtTTNNNkszeUJCbWZUSEswOWhMdTJxdXFQcVFISEFMMDU1bTFyQjhFcXRrazVtVjFBNlBvckpfdDNpSDlySzMxc2hn0gHDAUFVX3lxTE9PMU42eDlGdkYyajBCTWZlMGRYSVVEUmJnUXhUdnFiWUxObG1Vb25qZ3lpYkJDbXZsM2pfUHgwSFNMUWx5a093OFBDSmlhWU0xcUtXYzcyZmpFeExFajZaQjRFckI3YS1UOF9FelFLZUU2dWtSSzZHdEtFcXh2bmc5MXJ5MGJucnJhdmJYNjVndTdTY013MEEwQ0VNSFZHXzBmZmdMNnIwcVdEbXpjY0dJMnB0Zi05TS1zYWxrcUZsY2Y2WQ?oc=5",
-      "summary": "New Normal Rupiah, BI Rate Diramal Baru Naik ke 6,5% pada 2027&nbsp;&nbsp;CNBC Indonesia",
-      "published": "2026-12-16T01:00:00+00:00",
-      "source": "GNews – BI rate rupiah",
-      "groups": [
-        "Macro / Economy"
-      ],
-      "matched": [
-        "BI rate",
-        "rupiah"
-      ],
-      "big": true,
-      "id": "d615ab0f0fec8f1f"
-    },
-    {
-      "title": "Asian Stocks Fall as Fed Rate-Hike Concerns, AI Jitters Weigh - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORDM0Nmx1MUliOUIzVlRMR0tXVDROZWpDZVdUeTZJMEthVWRJWVM0VkZCRUFTRmdldS12bnhvdVRMQkVQcnVCZ2dyNjFvaFJXc2xEZVlEMTIwcElxeVVRdVdhaElfcDJxWmZDbHV2WE5idXdUUkJUMVFyaHc2TG1rR1dxZlpXeWhlRXRKdnN3VzNCOE9GdlEwck9IeGhaUHl3S2lQMm8zaw?oc=5",
-      "summary": "Asian Stocks Fall as Fed Rate-Hike Concerns, AI Jitters Weigh&nbsp;&nbsp;WSJ",
-      "published": "2026-12-15T05:53:00+00:00",
-      "source": "WSJ (via GNews)",
+      "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+      "link": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+      "summary": "Markets expect quarter-point hikes from the Bank of England and ECB on Thursday, taking their key rates to 4.25% and 2.75%, respectively.",
+      "published": "2026-12-17T00:01:01+00:00",
+      "source": "CNBC Global Markets",
       "groups": [
         "Global Finance"
       ],
       "matched": [
-        "Fed rate"
-      ],
-      "big": true,
-      "id": "b1063b40891e529b"
-    },
-    {
-      "title": "U.S. and India Sign Trade Deal, With Tariff Details Still Unclear - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX041TkdpSHlpdExTWVVBM3BYN3k4Qlh4SEVkTUJuLW5aLUQ0TDFmdm9WZFZsclFoaW81Q3RxbkhVQzU5dkJ6Y3IxeGxMLWI5N05fZVpMRlBrWXl3cURGS0VJWmthWUFBaUQ4cUlhN2RtUmlUYVBWd2tKemk0U2tMR0hpSHJLT29HNkhDSHJBeDJKd3NETnZYVGlSZDBEMkJKdHkwUGpISGI4UQ?oc=5",
-      "summary": "U.S. and India Sign Trade Deal, With Tariff Details Still Unclear&nbsp;&nbsp;WSJ",
-      "published": "2026-12-15T05:18:00+00:00",
-      "source": "WSJ (via GNews)",
-      "groups": [
-        "Global Finance"
-      ],
-      "matched": [
-        "tariff"
-      ],
-      "big": false,
-      "id": "53b204447d121680"
-    },
-    {
-      "title": "ADB revises up growth forecasts for Vietnam, Thailand, Indonesia - Nikkei Asia",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOb3NiZkVUTkgweTBKRHdBTXBBalBpUnEtVjJZRWF3bklLNzhHc1lXNU1jSF9nOWdHcnZoMzJxbm1Bd1lhaUE4QUdMQTMza1U4eVVJOXd2cW9vemp5MTFMRnZrU1lfWFVySk5EeVRaVTBlUzhlbjIzNWNqTDQ5SWZfUXp2TnJHbmhSRVZEd1B0VUItemdJR25LWmpR?oc=5",
-      "summary": "ADB revises up growth forecasts for Vietnam, Thailand, Indonesia&nbsp;&nbsp;Nikkei Asia",
-      "published": "2026-12-09T08:00:00+00:00",
-      "source": "Nikkei Asia (via GNews)",
-      "groups": [
-        "Global Finance"
-      ],
-      "matched": [
-        "ADB"
-      ],
-      "big": false,
-      "id": "40ba725af64fbd8d"
-    },
-    {
-      "title": "Watch Weak Jobs Data Unlikely to Deter Fed Rate Hike - Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWkc2bWFuR013cEgtYjAzUTh0RnlJUDlLdjU1bDJvSUxTN3BjOXV4THNfVE85cGtDZlVYMHNwZ0JhU0xnbG5wanB5cXpDOEVzb0lIdFJLNkE1YWU1NngtbFhYZF9FYTU1QmdidVdIOXFubnBZV0MwUDBQNGZ5RkJDczZPMGhCemZWZFF6X0tyb3JGSHk4X2Rtd2JJTElyVVJrVFRN?oc=5",
-      "summary": "Watch Weak Jobs Data Unlikely to Deter Fed Rate Hike&nbsp;&nbsp;Bloomberg",
-      "published": "2026-12-06T08:00:00+00:00",
-      "source": "Bloomberg (via GNews)",
-      "groups": [
-        "Global Finance"
-      ],
-      "matched": [
-        "Fed rate",
+        "Bank of England",
+        "ECB",
         "rate hike"
       ],
       "big": true,
-      "id": "7f6e807bac6a12b7"
+      "id": "ee3c01f30cd3ada1"
     },
     {
-      "title": "Indonesia and Thailand drag down ASEAN's 2026 IPO proceeds - Nikkei Asia",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTnVESy1ZUGhOb09lc3lDVkQ2YmhkVE9pZnhFZTY5dEZWSExqRGEyTmdzZlJ6ZzVHRE5NVmNiYjd5VmRnOWNyYjQwT21Hc1NYNjhoS01VbWVyUUtrb3BEN3d1RjBnbUpjN3ROWVVJdEV0TDBob21CM3NCejRzMWwwbDlmMHVzSF9yV0c4Tm82N05xMndxd09PZEs5MTA0V0RoUmJvWVl3?oc=5",
-      "summary": "Indonesia and Thailand drag down ASEAN's 2026 IPO proceeds&nbsp;&nbsp;Nikkei Asia",
-      "published": "2026-11-24T08:00:00+00:00",
-      "source": "Nikkei Asia (via GNews)",
-      "groups": [
-        "Geopolitics",
-        "Global Finance"
-      ],
-      "matched": [
-        "ASEAN",
-        "IPO"
-      ],
-      "big": false,
-      "id": "58f25f84d287ec01"
-    },
-    {
-      "title": "Gubernur BI Blak-blakan Alasan Naikkan Suku Bunga Jadi 6% - DW.com",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTjNEVERzS2ZRTG14dmtReS14WGVQOUtLTnptUFVxV3hocWRSZWVxZjJRNU9Fa2hIWFFZQmFCdTZWS2tqTkFSc1ZzY0RJNkxWakMxdDg2M25PRkxiS1VFUWJCMHBLSnFodVdXcE5wc2piYTQtMTRseVBXM19UdGI1YnlnQ0RhRHFqMk0zTlRTcVJnV03SAZMBQVVfeXFMUDdqM3VxUXVCRzR5VEZtUGlWRDkyeExERHVibDZQRlIxV2pDYzF2b3FkM1BfU3dpZkZ6WGVlWkxGVmhKa2JWbVVOSmhvNmFlTEVmVThjRWlvU0xmWXJhYUd5WmttUy1aUzBaQmFJR2tUMXZiZGNGOHItc0RBNmhZTjZmRlNhM0syd2lscmRNY19NMDVJ?oc=5",
-      "summary": "Gubernur BI Blak-blakan Alasan Naikkan Suku Bunga Jadi 6%&nbsp;&nbsp;DW.com",
-      "published": "2026-11-20T08:00:00+00:00",
+      "title": "BI-Rate Naik Jadi 6,25 Persen, Jaga Rupiah dan Inflasi 2027 - Suara Merdeka Surabaya - Suara Merdeka Surabaya",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbGxkZTZxWE80eWlReFFONkE2NVdoN09XTTJvNG9McUJuS1B4RVI4WkhCZ0kwcnBYQV9WWDZKUnZhcWhvcEVBZHhGa1ktMjc1Y1Rmb00xNThNN2pnWUdxMExSLVRaVmZWS09scDlTV0pnWkd0UklWOG5nNHdETkdIQndseEZ4X0hBYTk1bTVzb1htOGhKRVp4Smh1LV9nOTh0N21Fc0dCelBTYU44MzhOZU5B0gG3AUFVX3lxTE9HOGNjVkxtWmlyNml5c2x3aDM4SFdYNkJlY21VYUJDRWZma01TR1JCV1JJZ1ZIMjF4LUVLQS15YnRZdU5GUVhhb2xJWHJHdVlxMXdYZmJrZGVwT2IwYnhzbkRsR3FlQi1sLUwzSzhpUXh2MUJoLVU1M3VXSjJlQ3VOVWp2QVl4UFM5NUJEQ0FkSXhyTE1PZW9iZXhfTHRETWswbVZteE5LV2xucjJRb0FjYWdmQ1FOVQ?oc=5",
+      "summary": "BI-Rate Naik Jadi 6,25 Persen, Jaga Rupiah dan Inflasi 2027 - Suara Merdeka Surabaya&nbsp;&nbsp;Suara Merdeka Surabaya",
+      "published": "2026-12-16T22:00:00+00:00",
       "source": "GNews – BI rate rupiah",
       "groups": [
         "Macro / Economy"
       ],
       "matched": [
+        "inflasi",
+        "rupiah"
+      ],
+      "big": true,
+      "id": "f4e601c84b85f67c"
+    },
+    {
+      "title": "Watch Trump-Xi Talks Yield Little Progress on Trade & AI - Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaW1SWFAzLXRSdUJNLTJJSjA0WDVGRGZaZEFpS3draktybjA5LWpPdGNpa2UtTHVaUUQwZUhzWEVsdlgwQXJzYUM2ZWlLbk1xeWgyWHgzYzJ4eTEwNkRURVZ6R21NbHFYMDNQNVRzRjJYRFZDR29aWDN2M2wyeFJQS3Z3R1V4bGVKcWk3bHRGVXdWSHJX?oc=5",
+      "summary": "Watch Trump-Xi Talks Yield Little Progress on Trade & AI&nbsp;&nbsp;Bloomberg",
+      "published": "2026-12-16T08:20:35+00:00",
+      "source": "Bloomberg (via GNews)",
+      "groups": [
+        "Geopolitics"
+      ],
+      "matched": [
+        "Trump"
+      ],
+      "big": false,
+      "id": "2e20a6cb12ddfda1"
+    },
+    {
+      "title": "Stabilkan Rupiah, BI Rate Kembali Naik 25 Bps Jadi 6,25% - TopBusiness.id",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUE83T1duOHBaNjQwa0dMV1dHSmt3Q0JhekYzYnNUTkcwWGJvM1RzQWVIREZMNU5rYi1OUFJjNU0yZUVTZ0ZoTmJJVnBVSFNyQkRjQWk3R1psYm1BdXdkV0E1LXQtNkJwWU0xSFRXS0FxSjZ5em9HY29TUnVaSElUdzNWT1dSSzB3MmliRGppZi1rcnh4QU5z?oc=5",
+      "summary": "Stabilkan Rupiah, BI Rate Kembali Naik 25 Bps Jadi 6,25%&nbsp;&nbsp;TopBusiness.id",
+      "published": "2026-12-16T08:12:00+00:00",
+      "source": "GNews – BI rate rupiah",
+      "groups": [
+        "Macro / Economy"
+      ],
+      "matched": [
+        "BI rate",
+        "rupiah"
+      ],
+      "big": true,
+      "id": "9bee0a9695c526f8"
+    },
+    {
+      "title": "BI Rate naik ke 6,25%, tertinggi sejak Agustus 2024 - IDNFinancials",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTVdOR3dMd0p6bkR0dDhlM2pIRHpzNVk1VEQ1YTFQMG44eHpKM294aWYwcGJwYkV0YkljRk9Oa0tKb1lQTmJkSThsSlhSWXJrVGgtYTBPMmNzUmdDQ2U1WGt5c045bEZ4MW1mV3F5elN1cUhramxxN1JWT2VPSXdKUnhhMWV3SnhtSE9WV0d6OElSV1lQNUhlWg?oc=5",
+      "summary": "BI Rate naik ke 6,25%, tertinggi sejak Agustus 2024&nbsp;&nbsp;IDNFinancials",
+      "published": "2026-12-16T07:30:00+00:00",
+      "source": "GNews – BI rate rupiah",
+      "groups": [
+        "Macro / Economy"
+      ],
+      "matched": [
+        "BI rate"
+      ],
+      "big": true,
+      "id": "9c578d7e6e6d2196"
+    },
+    {
+      "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
+      "link": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
+      "summary": "The Lisa Cook case tested Jerome Powell. It's about to be Kevin Warsh's turn.",
+      "published": "2026-12-14T13:08:20+00:00",
+      "source": "CNBC Global Markets",
+      "groups": [
+        "Global Finance"
+      ],
+      "matched": [
+        "Jerome Powell"
+      ],
+      "big": false,
+      "id": "44f9771d88ec4256"
+    },
+    {
+      "title": "Israeli PM Eisenkot set to meet Trump in Florida this month - Nikkei Asia",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWkhyd0d0UDdXME9ocjVnQ0RHd19WWW5DQl81RUt6OXpCNGVORDVmaF94MDdlQ0tKeUx6cFIwLUtiUTc3aTJNdGEwWUlSOXhCa1VUcTl6SmlYZUxWalFtUkZRQ2NwSVNhcnBMVzBuRXVYQkdMZ1p1R0JlMU9XekljOHJhSjMxa2hlbEZVOXFHSTZSazdPVmNvSExROWFmXzdrWTdBQWs4TDI4MVAtQWdUcFpsZ1dPQkk?oc=5",
+      "summary": "Israeli PM Eisenkot set to meet Trump in Florida this month&nbsp;&nbsp;Nikkei Asia",
+      "published": "2026-12-14T00:07:00+00:00",
+      "source": "Nikkei Asia (via GNews)",
+      "groups": [
+        "Geopolitics"
+      ],
+      "matched": [
+        "Trump"
+      ],
+      "big": false,
+      "id": "c37392fb09e9cb05"
+    },
+    {
+      "title": "Indonesia’s Prabowo Signals He May Remove More Police Officers - Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQLTI3MGhMMmFsWElwZGMwRTFLeGM3eVA2RXVYR1oxYWtwb2c0ZGxNRnptYzFTMzViZXNTUkpoamVfSzBJNG9LT0NaSF92al9YRXhoZVRCRkdRVW11TmtabGsxMlBkZUhwVnNQSnZjaTllYUdCTkdldzVua2xhdzB4WXlBVlFabHhvd29qYVRzS3lXTmpTSmI4c3gxSWJianFta0l5V1p4UHpVYW5MdkZvRHRUQQ?oc=5",
+      "summary": "Indonesia’s Prabowo Signals He May Remove More Police Officers&nbsp;&nbsp;Bloomberg",
+      "published": "2026-12-02T08:00:00+00:00",
+      "source": "Bloomberg (via GNews)",
+      "groups": [
+        "Government / Policy"
+      ],
+      "matched": [
+        "Prabowo"
+      ],
+      "big": false,
+      "id": "efe1b0ecafc916b9"
+    },
+    {
+      "title": "OECD Soroti Arah Reformasi Ekonomi Indonesia, APBN dan Danantara Jadi Dua Instrumen Utama Prabowo - bataviapos.id",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQ19Dd1RJOU5nT3ZwS1dGU01UZWc3WGVaSXBDZ1FuMHZGbWtSVTZURjY2MjBpd2dLWkR0NWw2eS1naFBGdVgxcGQtWWI1cVMyblJxX1BodzNvaDRvVmFpOFdIWmw4Z1d0S0VlUnRDbi1YZjBqRkJydURTbTZqaFl1SDBaZUFtZjF0X0VpRndsejVFeUNUeF96dGtYOFBpdWc3cW1kU3l3U0dMRHFYVEJNSmoxQzg5blV6YTk3QmFoV2NYM2JMeWxQZ0dWaThJcHNjQmhZ?oc=5",
+      "summary": "OECD Soroti Arah Reformasi Ekonomi Indonesia, APBN dan Danantara Jadi Dua Instrumen Utama Prabowo&nbsp;&nbsp;bataviapos.id",
+      "published": "2026-11-27T08:00:00+00:00",
+      "source": "GNews – Prabowo APBN",
+      "groups": [
+        "Government / Policy"
+      ],
+      "matched": [
+        "APBN",
+        "Prabowo"
+      ],
+      "big": true,
+      "id": "454cff55cfb28f28"
+    },
+    {
+      "title": "Pelemahan Rupiah hingga Suku Bunga The Fed Jadi Alasan BI Rate Naik ke 6% - Suara.com",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVk1sd19DdFRqREtmc0gxMjVJZjVLVDk4Q0gyQmhTeUw5R1ZsREJzQlBLaEFhMG1ZMTlCUkZfR2hrWnlCUUVBUkZNN3BjRm9XYXVMaXl4ZWl0clhpSnpRbU8tUS16b3NmSGdmYjJreFM5bUQ3aWVNdmxLQ2JnWTA3TmJqMF9hVHNPdlZET2JaVTNOa05DMTRCcGlmb0lOaHBGQ3lSMFFRUEl5Z21ENy1jOXplTWpaVjgyVTVJ0gG7AUFVX3lxTFBZZ1Jfd0dJSm9DWFR1ek9pcU9pbm5PZm83dENEcEN0NE51Z1FlU21sSVkySVJ0dmNWM0pwQ2o1NmlfUUpNMjhNZnRmekduRGd2ZEk4eVhmM2lEbXA3cVRITGRsLVVvZGJPamNEc1VTMGl1OUJlbU9EaXFFV1FfZ2xFaHlhU2JteVNLZVBDOVBKcFc4TUdCMmZYaEQ4TmVlNzFJa1ZhNGF0dnljQlJ5R3pWOUNEMGVOb05JWWs?oc=5",
+      "summary": "Pelemahan Rupiah hingga Suku Bunga The Fed Jadi Alasan BI Rate Naik ke 6%&nbsp;&nbsp;Suara.com",
+      "published": "2026-11-22T08:00:00+00:00",
+      "source": "GNews – BI rate rupiah",
+      "groups": [
+        "Macro / Economy"
+      ],
+      "matched": [
+        "BI rate",
+        "rupiah",
         "suku bunga"
       ],
       "big": true,
-      "id": "ba110f205cb4c662"
+      "id": "07068d4da5e10d93"
     },
     {
-      "title": "BI Beri Sinyal Kembali Naikkan Suku Bunga pada Desember 2026, Rupiah Jadi Sorotan! - Pasardana",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUUQyNGpJcDRGTVd6WE9RdVBaSUFhUWkxUDI2R1otU0pBVnBXQnZHaVVoR2t2eUlVTjhLeExWWWp5TjVSQzlfYi1SZkFfZmMyZWZBV1lCaFpnZnhXQ0szcmN3QzhnUnJxZHgwVjI4bWJzUUZ0N25PdUpHeTN5N3dKQ29qenAzNzJnb0JvUGVVYXF2WjU0MF9sM1ZsYklkRFhKYVNTalhWN2p5ZTJDRFc5NFJBVFdWc0dT?oc=5",
-      "summary": "BI Beri Sinyal Kembali Naikkan Suku Bunga pada Desember 2026, Rupiah Jadi Sorotan!&nbsp;&nbsp;Pasardana",
-      "published": "2026-11-19T08:00:00+00:00",
+      "title": "Ancaman Krisis Ekonomi Indonesia Kian Nyata, BI Terpaksa Naikkan Suku Bunga ke 6% demi Menahan Rupiah - Aktual.com",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZXNWVWpaSXlINTlGVjZnZm9FdG9QQS1aVXlGOTNkRllLYmpjei16azRUa2c5SzEwTXdRWXRaTVdRUEVYQ0NLYWM3a3FWMDJfQVg1R3FIenBWTmZIY05qUnUxeGl2ZldRay1vUFlrVHNmU09EaTdxOWwtWkNVM19tSmx4dks3Y2VXbFhvQzdtWC1KMzVzdEJ5dmIySjJXWFhDN1dITjVHaGRSNmNzSVJabmZjcEhPWVRzS1Yw?oc=5",
+      "summary": "Ancaman Krisis Ekonomi Indonesia Kian Nyata, BI Terpaksa Naikkan Suku Bunga ke 6% demi Menahan Rupiah&nbsp;&nbsp;Aktual.com",
+      "published": "2026-11-20T08:00:00+00:00",
       "source": "GNews – BI rate rupiah",
       "groups": [
         "Macro / Economy"
@@ -1698,12 +1743,29 @@
         "suku bunga"
       ],
       "big": true,
-      "id": "c439d51c764095a0"
+      "id": "dd77f0a8964979d4"
     },
     {
-      "title": "Jelang Pengumuman BI Rate, Rupiah Menguat - Liputan6.com",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNemswYXZ2U2haVEg1aUkzZXMyRDVNdXpiUVN2amRUZi1PVENrOW1ma2d6WEg5QUUxdE5sNVJCdkJ6MXBkLUZjQXZvczRXVEFkbF92ZUFSWU1LRkF4WWZoUnZKNWVsbUYxeFEwbWVKd3RBU1pVQ1J6UmdKWFFCSnplM0J4YmRMMklEcFUzQVBn0gGDAUFVX3lxTE1RLXFuZFByVTM1aGJ6bGYwdUsxaGYyVFF0NWo1YnJObFhJamlLLXExa3lUSV9Ta1YybE1TbDV3enRlVDhmbWFOVW92VkFQTDR0c2lKUnItbWxPRXU4eXhVSjQyWHZvVF9QdXg3clN4R0dHR0EtMkFmaE9jaGJoSlhSb1c4?oc=5",
-      "summary": "Jelang Pengumuman BI Rate, Rupiah Menguat&nbsp;&nbsp;Liputan6.com",
+      "title": "Indonesia resumes rate hikes to defend rupiah, more tightening seen - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQanJKMzJaNDVraEhpYUJhZ0JYZjdwQU9QSG5xNGtvR3VWaEtRSGJ4ZE9fTkxDYnBObnB2c3Z4bk1kdWtFekF5bG9aZVJvMjk3S2dBWlp5QURJcngyNUVWZkFCZXFjZFRaNXRlN3NGeU9ybm9JWTMtY1NBQ2xjVkZxLU1HOTJnNTgzRjd6Qm5MNXYwbkQ1c1E?oc=5",
+      "summary": "Indonesia resumes rate hikes to defend rupiah, more tightening seen&nbsp;&nbsp;Reuters",
+      "published": "2026-11-18T08:00:00+00:00",
+      "source": "Reuters – Indonesia",
+      "groups": [
+        "Global Finance",
+        "Macro / Economy"
+      ],
+      "matched": [
+        "rate hike",
+        "rupiah"
+      ],
+      "big": true,
+      "id": "fda369fc5764a97b"
+    },
+    {
+      "title": "Bank Indonesia, Pengumuman BI Rate Naik Menjadi 6% - https://janalokajournal.id/",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVUlY4bXE5aUZ5UmpPeDJ2czBWNElmcXFyTFFzZm9kbWppeXRzOUswSWFrWTZ5VW12cDZHTFVhSE1xZUdsZklyMGt5NEhMZXNZcHVIODZTem5vd3lGcVVKcVVfUGFPNmJX?oc=5",
+      "summary": "Bank Indonesia, Pengumuman BI Rate Naik Menjadi 6%&nbsp;&nbsp;https://janalokajournal.id/",
       "published": "2026-11-18T08:00:00+00:00",
       "source": "GNews – BI rate rupiah",
       "groups": [
@@ -1711,64 +1773,82 @@
       ],
       "matched": [
         "BI rate",
+        "Bank Indonesia"
+      ],
+      "big": true,
+      "id": "4f57a2553032f501"
+    },
+    {
+      "title": "Indonesia Resumes Rate Hikes to Aid Rupiah - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeERpRkoxUnZvUkxnQmFhVHV3MnhsUkR6eXJybkx6cy1YVUtMS2xhV0RLb1h5dmlDME5CNldLdE9tU1RmNHE0azF2YS1xSzluRTM4LWhEMzJhVzV6U1BjMHE4MF83eC1iUEJSb2VsSlZyMjdxRUhVdzlrb2pZWER0dXdYcUZMT2JTVFYzWkwzSXBpQ2ZvRkc0MnVuV0ZySW1kakdadlduRENyakhBS05Fdg?oc=5",
+      "summary": "Indonesia Resumes Rate Hikes to Aid Rupiah&nbsp;&nbsp;WSJ",
+      "published": "2026-11-18T07:39:04+00:00",
+      "source": "WSJ (via GNews)",
+      "groups": [
+        "Global Finance",
+        "Macro / Economy"
+      ],
+      "matched": [
+        "rate hike",
         "rupiah"
       ],
       "big": true,
-      "id": "4fb2f7640a9fbc7e"
+      "id": "1c6f53565cee6893"
     },
     {
-      "title": "Inflasi Naik & Rupiah Tertekan, BI Hadapi Dilema Suku Bunga - CNBC Indonesia",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOa3B4ZGozeTVSVEZrWFlOSm1DWWFZbzBBbG9vWnEwRHBwdlA3Rm50aGl6NThlSnJrV2ZDZ1FuMXFaVUVOMEhNaGNQMXpnZ28yYk1XZnpvS041b29obzJ6aW9TQTBkRGNFWjdqTGJzdlBYeGVUZXZ0X242d08xNFRhckxlcm1CRFJOa1FzN3h3bG15dVYzOVJZbS1iOXJYZ3hXWDhEVFNrc3NnaDNIMEdIX1NxaWJDQzRpRkHSAb8BQVVfeXFMT0I4OFJrMU1fSndzcmFnb2t1OTFUMDRLM2FmVkVlS2htNnJoc0FodXFKaWctSDVXNW9UWktUMVBSUzZXRWttTUkzT3BSN281eEVSdHcydWprQkl2ZGlqTVdEcUN2NUtxRl9FVXRVa3hTNEZZdDZ1M0lKQnk3TnBWUUtkUmsyY19fOGVxeXhZYklLSm5Rek5OelVzT01qSVBqZ2hnWWE3b1piQWFxeUF6SWdTTVFtMDdob0NfQjZMMzA?oc=5",
-      "summary": "Inflasi Naik & Rupiah Tertekan, BI Hadapi Dilema Suku Bunga&nbsp;&nbsp;CNBC Indonesia",
-      "published": "2026-10-21T07:00:00+00:00",
+      "title": "BI Rate Naik ke 6%? Dampaknya ke Saham Bank dan Rupiah - Ajaib",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaVFZc3NndDdKOUNQMkZrdDhZZnFZR2syOTMzQ2F0bVBKR3RRWVlYT3VLdUdteFI3dWFtZ2UwbkRlbkFoVEo5V19ROTZJNHVBUG1JQjZXMTZyTFMyb21VRGdyWGFQV1V2SEJPcDNxdDlObXp3YzB0TVMzeTdXQ0t3X2d0NWJxZElqekllLWFlSk8?oc=5",
+      "summary": "BI Rate Naik ke 6%? Dampaknya ke Saham Bank dan Rupiah&nbsp;&nbsp;Ajaib",
+      "published": "2026-11-16T08:00:00+00:00",
       "source": "GNews – BI rate rupiah",
       "groups": [
         "Macro / Economy"
       ],
       "matched": [
-        "inflasi",
-        "rupiah",
-        "suku bunga"
+        "BI rate",
+        "rupiah"
       ],
       "big": true,
-      "id": "2c7e16c4f58d33ba"
+      "id": "8bc8bce87bffad38"
     },
     {
-      "title": "Tekanan Rupiah Bayangi Kebijakan Suku Bunga BI ke Depan - Kompas.id",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObHJ4cDZsX2ZPdWFYMlRPU1N2NXlWZXNjNDNlQkNnbHBySng2QmpveUJPaHlrMGt3TjhSUjA4YTF6clVXVXlmcUJpQVBEMDhBMmtQcGJJR0ZiRzdEZFlpQ1M1Z0ZJcERvNlp6TzUtWWJmRTE2OFlNbVFZZUNvWV9sTXJYckxIdw?oc=5",
-      "summary": "Tekanan Rupiah Bayangi Kebijakan Suku Bunga BI ke Depan&nbsp;&nbsp;Kompas.id",
-      "published": "2026-10-21T07:00:00+00:00",
-      "source": "GNews – BI rate rupiah",
+      "title": "Prabowo Janjikan Anggaran Daerah Lebih Besar, APBN 2027 Mulai Tunjukkan Realisasinya - beritanasionalupdate.com",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZ25sazFBNFJxOHJsNF9LU3FxRlN6Y1JoY0RTcUQ1MUtGVGoxVnBuU3pMZFFCOVJUVlBrakhpaGxScTBTaVBMSUNmTjFORlpSVFA2UnZHcFpPLS1oZTRvSkNXWHJieGd0cldtWm8zZUo4czdHTXZ0VGFtM09TdFMxaU93dXFpSS1Xc3l3ZkRRTDROUHdIUms3S1NvS2xBUGt5SDUyWHk0QjBxUXlORGFxdXIycmh0TW1pYzBZdU80MlptYjI3R2FDbDBKRzdSWEFT?oc=5",
+      "summary": "Prabowo Janjikan Anggaran Daerah Lebih Besar, APBN 2027 Mulai Tunjukkan Realisasinya&nbsp;&nbsp;beritanasionalupdate.com",
+      "published": "2026-10-25T07:00:00+00:00",
+      "source": "GNews – Prabowo APBN",
       "groups": [
-        "Macro / Economy"
+        "Government / Policy"
       ],
       "matched": [
-        "rupiah",
-        "suku bunga"
+        "APBN",
+        "Prabowo",
+        "anggaran"
       ],
       "big": true,
-      "id": "43cff2139f1d19f8"
+      "id": "c9ea2113dc22a66a"
     },
     {
-      "title": "Indonesian stocks sink most since 1998 on MSCI downgrade warning - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTGZDclBEV0w3ZFJ3bE8tckwwTE1YTXBXTG1GdGNfN2Vkb1BsaXFoZVo1QUF4YUhzanBOM05HNmR6X1gyalBGR05HQk5NM1VhY0VGbUhqb0dIN2txQklscWtMaVd3MVE3QTdISTRVbDZXdEpXa25EUHpZejdrZ1ozdFlOOTBBT2VfT3VFcmh5UmpjRWFoelZTUEZKOTl5UEhrc1dpWVQ3ZUpMd1NmVE8ybA?oc=5",
-      "summary": "Indonesian stocks sink most since 1998 on MSCI downgrade warning&nbsp;&nbsp;Reuters",
-      "published": "2026-10-16T07:00:00+00:00",
-      "source": "Reuters – Indonesia",
+      "title": "Dua Tahun Pemerintahan Prabowo-Gibran, Ini Capaian Program dan Target Ekonomi 2027 - inikepri.com",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTTNWa1JKWlJaSG1vOUFFX2tYRHo5OGpiR1FRemFVNlFxNEZqS3AxYTJNU0J5NWRLaTNHY1JlR2hILTJ3ZzZTMlg0Y3kwUUVwNGxibDdZdU8tZWNiZm9ld3pyOXpLZy1VX3had1dVRFhBZ3hITUdod2pwRFF1Y3c2MjRlRW1oMmZwWmEwNUV5QnUtbkJPaEpPNE1nOXQ1M2xFcm94b1hSUVJyMFBJRXQ0NFZPazhjUldaY2c?oc=5",
+      "summary": "Dua Tahun Pemerintahan Prabowo-Gibran, Ini Capaian Program dan Target Ekonomi 2027&nbsp;&nbsp;inikepri.com",
+      "published": "2026-10-09T07:00:00+00:00",
+      "source": "GNews – Prabowo APBN",
       "groups": [
-        "Global Finance"
+        "Government / Policy"
       ],
       "matched": [
-        "downgrade"
+        "Gibran",
+        "Prabowo"
       ],
       "big": false,
-      "id": "0c4f1bf2a498a851"
+      "id": "23e9379429fbe533"
     },
     {
-      "title": "Dua Tahun Prabowo-Gibran, Menkeu: APBN Dorong Ekonomi dan Pembangunan - RM.ID",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUUtPeXFodllkTTZhSkdiYVdIQmZhTEN4dU80akpVVnpQZWZtN0JVVV9JYTM1Wm10NTdJVjVzcmJIZ0NFMnBhTFpOOXRVSWM0ZFVSUzY2NXV1LXNBWjl0UkpUbEtLbEVKVkJya1VYdDFPemhSVWYtQWRsQVdmajVkUVNvOHVuVU90aW11N1BxUGQwNTFYZWp5akFwck5hV2E2QXN1cDNYTUFjY3hQRjhYNkdrTlR0cldFTEQ3SlVGajB2SVA4ZUY2RW5nbw?oc=5",
-      "summary": "Dua Tahun Prabowo-Gibran, Menkeu: APBN Dorong Ekonomi dan Pembangunan&nbsp;&nbsp;RM.ID",
-      "published": "2026-10-09T07:00:00+00:00",
+      "title": "Dua Tahun Prabowo-Gibran: APBN Perkuat Program Prioritas dan Jaga Stabilitas Ekonomi serta Fiskal - Kementerian Keuangan",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPREd2ZXNTV2VuYmR6QmExUHN3T0hpTkdzRWpHQVdkTU1mcHNWNlQ2djdxZ1hYSWdETnhoVk1aYUZINURSdDByaVdFcnB4OWpTQU1vVG5fbWVSUnNOYnpGRHJGd05QeWFoZ0hjeVZBMGpGUkY1OWRqOHUwdzVjLXBQNDJRQURRV3hvZEp4ZklWVElTYy1icTVTcVVhVGJ4d0g0Ykp2Zzhn?oc=5",
+      "summary": "Dua Tahun Prabowo-Gibran: APBN Perkuat Program Prioritas dan Jaga Stabilitas Ekonomi serta Fiskal&nbsp;&nbsp;Kementerian Keuangan",
+      "published": "2026-10-08T07:00:00+00:00",
       "source": "GNews – Prabowo APBN",
       "groups": [
         "Government / Policy"
@@ -1779,187 +1859,13 @@
         "Prabowo"
       ],
       "big": true,
-      "id": "98400f53277c8092"
+      "id": "c360ab90aab786b3"
     },
     {
-      "title": "APBN 2027 di Era Prabowo Menjadi Alat Perlindungan Rakyat - PT Suara Dewata Media",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOenRUR2x4V3RVVnRZcERJV05rTTY4dElGdDhPdlozd1F4U0FkZElraFpodDV1V19qSURLZi1YTENfX1NtelZNMXFQTXNBXy12N0xGQWVTZmU2X2ZIeFQ3SXh3c1h3dTlfRXBuYnZmYWVEbEJ3LVlyQnh6UEdUUjdxYXduOEVvOXZaT1g4b1FsOUo1OGVXVjBTaUtDaVpfNnJqaGlYNnlFZzg?oc=5",
-      "summary": "APBN 2027 di Era Prabowo Menjadi Alat Perlindungan Rakyat&nbsp;&nbsp;PT Suara Dewata Media",
-      "published": "2026-10-07T07:00:00+00:00",
-      "source": "GNews – Prabowo APBN",
-      "groups": [
-        "Government / Policy"
-      ],
-      "matched": [
-        "APBN",
-        "Prabowo"
-      ],
-      "big": true,
-      "id": "3d45e98034f04f0d"
-    },
-    {
-      "title": "Pengamat Soroti Kabinet Prabowo yang Makin Gemuk, APBN bakal Tercekik? - KabarBursa.com",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNckp5NVVpWG9MTXpscXhEbUhCZ3c0OHU2OUNKRkl5Wm1MTFpVMF9zQ2xTa2U2MnpFbW9QbGo2TkM0RExOVDRGRl93TWRhamNpcUJXWkFJSmlJdkpGVm1mZzFoUU80S2otdzZpTW42UWl1UW42VzZDYVdrZjF5UHFjWVBjenlqaVg2czBKUHJhbXB6YWJKak82d0QzZEFRMDNmdHJB?oc=5",
-      "summary": "Pengamat Soroti Kabinet Prabowo yang Makin Gemuk, APBN bakal Tercekik?&nbsp;&nbsp;KabarBursa.com",
-      "published": "2026-10-03T07:00:00+00:00",
-      "source": "GNews – Prabowo APBN",
-      "groups": [
-        "Government / Policy"
-      ],
-      "matched": [
-        "APBN",
-        "Prabowo",
-        "kabinet"
-      ],
-      "big": true,
-      "id": "865eb111d7824c36"
-    },
-    {
-      "title": "Alasan BI Tahan Lagi Suku Bunga 5,75%: Jaga Rupiah! - CNBC Indonesia",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWTEtc2JPck1Dc3FsN1FLeFBYVU1NLXlVTEphakNaMnQwWFhGR0hoREhIYXZaNVVVdmVTQUhtLXpmWFQ5ZkpjT0JDaEdJdTM2WFRLLVZJYk1sWGs0MThaaXVULUlRcnNUMm5nMlloeVpIaFJHTWFUQ1pUS3NmWkliUGpWVTV3VnZ1RThEOWNKNHRMVW5Uc3FZM1JXZmp6RUw5THpFSF9MdGdhc3pfUHfSAbMBQVVfeXFMUFE2Ym0tak1aaERMZHpqR0FRcnpLbENfOVN1aUZhb3BnbGlZd2M0YTZNaVJYWFFURG9sdFo2NGlxZjhfOGVzaTFkMlBKTXoxZHFlZzdMZUdoSjZEbEVVTXd5Mm9TbEF0QVRRYUdRNnZUQ1VCZTRyQVJzN3poaE9sa1hIam9NbXMyd01wRzVBWlFvQ3hFUWpzaUNiOUNwOFQxWEI5aW81a2tTdzdrT050RVFNNDA?oc=5",
-      "summary": "Alasan BI Tahan Lagi Suku Bunga 5,75%: Jaga Rupiah!&nbsp;&nbsp;CNBC Indonesia",
-      "published": "2026-09-23T07:00:00+00:00",
-      "source": "GNews – BI rate rupiah",
-      "groups": [
-        "Macro / Economy"
-      ],
-      "matched": [
-        "rupiah",
-        "suku bunga"
-      ],
-      "big": true,
-      "id": "f8515ba622093a28"
-    },
-    {
-      "title": "Prabowo Copot Purbaya, Suahasil Nazara Naik Jadi Menteri Keuangan - Sumbarsatu",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcWI3WHJla19JMTNITGZhT2xqSmRtTlF2NGxIbzlZZlpHVXZ2WWk2TjNmbm1PTkxvYXg3Z2RObnd5LWhRcUlhR25qYTVZZlVBNlVLdFJob2JsUWJqVWwxTTBOQzl2b3k2RUhWdnFjYlQzVGp5OHh4S1EweWhId2R1S2pXS3k2b29tcTFObHE3UW90NlFkWHl3OUwwME1IYXE0dnc?oc=5",
-      "summary": "Prabowo Copot Purbaya, Suahasil Nazara Naik Jadi Menteri Keuangan&nbsp;&nbsp;Sumbarsatu",
-      "published": "2026-09-14T07:00:00+00:00",
-      "source": "GNews – Prabowo APBN",
-      "groups": [
-        "Government / Policy"
-      ],
-      "matched": [
-        "Prabowo",
-        "menteri"
-      ],
-      "big": false,
-      "id": "b971f372181bf408"
-    },
-    {
-      "title": "Copper Scales New Heights on U.S. Tariff Fears, Supply Challenges - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeEp6RlN2a3RNRXNfNW9NT3NycUxmZlVmMGpMWDZVaWdzUVBjMDFTMEtBOXQ3dTdoX2o5cldUVzl0ejNaUjRsQm5Eczh1MWdPQ1FISFROQzlNRXV6cE1fRG85S1QtLXJQRXcyOHFJbV9iUl9KTWVSclJUY0Z5TGhseUdRdGZsOVk0UHhncWU4SDV0OHd4MTRJNDkteGwxcGZPdnBiYjNsSE43eURvTE9yUTV6c0V5SkxoR2p3?oc=5",
-      "summary": "Copper Scales New Heights on U.S. Tariff Fears, Supply Challenges&nbsp;&nbsp;WSJ",
-      "published": "2026-09-08T07:00:00+00:00",
-      "source": "WSJ (via GNews)",
-      "groups": [
-        "Global Finance"
-      ],
-      "matched": [
-        "tariff"
-      ],
-      "big": false,
-      "id": "46bb3a26cedf6576"
-    },
-    {
-      "title": "SBY Tanggapi Pidato Prabowo: Sasaran Ekonomi 6% Cukup Tinggi, Great Hope - detikNews",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYllWTHRvZnRhSHNuYXhxS2pmNV9SZEpJZmRmQmZ4NVJXVlp5TjZDb3ZYXzdSeVVHamJoZ0FJLVBJTjY3Tkp0TlBVWEJVNm5jZHQ3djAyXzV0Y3F6cWItSEVfVDktT0tBOVR1c0V0OU1xZlg0TnkzaEZ2OWhwTURCVkQ3TDBJSmZzTmtydDBTR0dzOHg0WEtpZnR5VHZOUUZqTUFvTjRFbHdHU3plcXfSAbMBQVVfeXFMUEhCUUVRa2FUelFRcEI1cVA4bkM4ZHNoNXI2andmN3J3bGNYZUxucGVUV3JsRDJULVdnbDA1cFJ3N0tvRHNQbUhFVVQwRjdpT1B1Nm5tbGk0Q1Y1U1FUN1hIcGtjRUpwNi0tM2FzOVhJUzJTUUdPUVpXaGlqNHI1QWlNOWtFeVNtczIzQ09vRWlwb1RlWk16WUdpcFAtMVpMeklFT0Q1QkdsMVY0VXhhN0tPZVU?oc=5",
-      "summary": "SBY Tanggapi Pidato Prabowo: Sasaran Ekonomi 6% Cukup Tinggi, Great Hope&nbsp;&nbsp;detikNews",
-      "published": "2026-08-16T07:00:00+00:00",
-      "source": "GNews – Prabowo APBN",
-      "groups": [
-        "Government / Policy"
-      ],
-      "matched": [
-        "Prabowo"
-      ],
-      "big": false,
-      "id": "af505f5bb8cda0cb"
-    },
-    {
-      "title": "Presiden Prabowo: RAPBN 2027 Fokus pada Delapan Program Kerja Prioritas Nasional - Sekretariat Kabinet Republik Indonesia",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZ0JDa0FQSkhiNW5rRnN5VTE4T05XRm1jQXNVWnozMHhVYXYxaEc5LS1qNFZhcFNobW45OS1iRDhVX0lwZVFHazRBRVpJYS0xam5qTDJmVm9aT2tmLTJ0ZThsUVBORlkydGxDdXlKanYwQU9NYjlRSThTZDNEOTRTOGFPTElMZUdzY1Z6MjRYbHV3WUV0LTBTVzlrV1ZmOURlMk1N?oc=5",
-      "summary": "Presiden Prabowo: RAPBN 2027 Fokus pada Delapan Program Kerja Prioritas Nasional&nbsp;&nbsp;Sekretariat Kabinet Republik Indonesia",
-      "published": "2026-08-14T07:00:00+00:00",
-      "source": "GNews – Prabowo APBN",
-      "groups": [
-        "Government / Policy"
-      ],
-      "matched": [
-        "Prabowo",
-        "kabinet"
-      ],
-      "big": false,
-      "id": "e580d0e201ca8fd2"
-    },
-    {
-      "title": "Presiden Prabowo Sampaikan Sepuluh Langkah Besar Transformasi Indonesia - Sekretariat Kabinet Republik Indonesia",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZjBLX0tqZWpQOXVMZHUxQ0NsRVBpc1daVk5QcExlNFZvSWpUTFpCME5vM1luUzAyQTF3TFk3QUc0d1J0aWVUM2w3T3RtTmJvalVDY3pmV3hvbGo0VXVTN1J0OXhCRU5MN0VNU3dUSTdMUE9jSjlHTGVHYm9KbjV1VlZNLXBPWENLLXZYRWVYMERkUGFxV2N0YQ?oc=5",
-      "summary": "Presiden Prabowo Sampaikan Sepuluh Langkah Besar Transformasi Indonesia&nbsp;&nbsp;Sekretariat Kabinet Republik Indonesia",
-      "published": "2026-08-14T07:00:00+00:00",
-      "source": "GNews – Prabowo APBN",
-      "groups": [
-        "Government / Policy"
-      ],
-      "matched": [
-        "Prabowo",
-        "kabinet"
-      ],
-      "big": false,
-      "id": "5ee1503a6c9f3a04"
-    },
-    {
-      "title": "Jelang Pidato APBN 2027 Prabowo, Cek Target vs Realisasi Makro Terkini - investor.id",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV3Y2UnpoYlJVQXRuWXFQZFQ1aWZRZ2VQLW13TFZuSGV4aFBIYkdqampwZ012NF9uUlhBcGx3aXRjNGkxdzJvZGR6WGVVQTRaNWl0ZkdMeE5VUkRIbXRHY0tvMzQtcEtHeUt3eC10SVlZdGE0Slh5TEhfejlyaGEtc1p0M3ZnUkNhVXoyLTY0aHNFODVRbkdUNmpRbmVRcF9fNDV5bGMwLWl4NU5NRVE?oc=5",
-      "summary": "Jelang Pidato APBN 2027 Prabowo, Cek Target vs Realisasi Makro Terkini&nbsp;&nbsp;investor.id",
-      "published": "2026-08-10T07:00:00+00:00",
-      "source": "GNews – Prabowo APBN",
-      "groups": [
-        "Government / Policy"
-      ],
-      "matched": [
-        "APBN",
-        "Prabowo"
-      ],
-      "big": true,
-      "id": "e58e9702cd7bb27e"
-    },
-    {
-      "title": "MSCI delays Indonesia downgrade verdict and frustrates South Korea - Financial Times",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPckNwX01xbnM2VEtUSnBKelR0OE02R1lHd2dhenBCam00SXZsRjM3bFk0OTFrR0JVUl9mQktKdlMyU3Q0SDQyTVl6Sm9DVk1TQ2RoT2NEb0pTOUo3enBMYl9oTjhFWUx6TXR5eUdpWlZ6RlZEVERxWUVPdUZlS1o2cW9iMDE?oc=5",
-      "summary": "MSCI delays Indonesia downgrade verdict and frustrates South Korea&nbsp;&nbsp;Financial Times",
-      "published": "2026-06-23T07:00:00+00:00",
-      "source": "Financial Times (via GNews)",
-      "groups": [
-        "Global Finance"
-      ],
-      "matched": [
-        "downgrade"
-      ],
-      "big": true,
-      "id": "a141d185f7746665"
-    },
-    {
-      "title": "BI Rate Naik Lagi Jadi 5,75%, Begini Proyeksi Rupiah Sampai Akhir Tahun - kontan.co.id",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZHhfMEhUajBHRGVsVUphMFplZnBPU25mOFJqSmJRV1V1RXNZeXdfdF92U0h3NmZtRC1yTFU0RUx3RmpUOHJqRVFvRjJFSGVWSHIwMXZ6XzZpUm1teXpERVNlR0FQaWxPamhzanlocmJweGNjcGp0NkxkWWNjd0xaMnhXQWZTa2ZzM1UwN3huclUwNDhNWG1EYlR4SnFKSE82WjRXSWc5RdIBnwFBVV95cUxNLWVFelNBcFdybUptWlFQMWkwVWVVakQ4aTRmYWR0VXN3X1hnTUhUTnhUYlplLWltTVNPUXVnWEdOZ2NmakE1Skx6VVEyZl85aHMwQU52MkZ3THZqSHNUWEprbjdLcElNVGxsRlAzU2ljWTBKWXA3UTFGWUk2RGFjdVdWeTJxWjB0a1poM2JGNHk5V3BENUNFam1GekwzNnM?oc=5",
-      "summary": "BI Rate Naik Lagi Jadi 5,75%, Begini Proyeksi Rupiah Sampai Akhir Tahun&nbsp;&nbsp;kontan.co.id",
-      "published": "2026-06-20T07:00:00+00:00",
-      "source": "GNews – BI rate rupiah",
-      "groups": [
-        "Macro / Economy"
-      ],
-      "matched": [
-        "BI rate",
-        "rupiah"
-      ],
-      "big": true,
-      "id": "b4f21f4b0eae4a09"
-    },
-    {
-      "title": "BI Rate Naik Jadi 5,75 Persen - Maybank Trade ID",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5XVDJXNlBiVy1sYXZSdC02ZzE0VUwydEx5TThhYkhoS21faVJpRU8zYTRfUEd2ODJJY2RtT0RCaUlMZU1pOXo5dU1ZbnZvYTQtU3hQVjVfSVdyZDV4M0JONFRfbmlNdnQwR21uUXVySVNkaGR5MUE?oc=5",
-      "summary": "BI Rate Naik Jadi 5,75 Persen&nbsp;&nbsp;Maybank Trade ID",
-      "published": "2026-06-18T07:00:00+00:00",
+      "title": "RDG BI Oktober 2026: BI Rate Ditahan 5,75%, Ini Dampaknya - Pluang",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOT2FpbTJCSXptWXprNWxDLTZuUFNldFEwaVQtNGwzN0stQXNjMGVpTWRlWnZLTGVBcXFKSEVmWmEtS056ckczRWQtVWM3LXUtajdUQjAtb2Q4RXpubWtNbG12WXdRM3pnUzB4VjlOMnk5a0h6Vjd0ZDZRZjRTLXdFbVpSUQ?oc=5",
+      "summary": "RDG BI Oktober 2026: BI Rate Ditahan 5,75%, Ini Dampaknya&nbsp;&nbsp;Pluang",
+      "published": "2026-09-22T07:00:00+00:00",
       "source": "GNews – BI rate rupiah",
       "groups": [
         "Macro / Economy"
@@ -1968,30 +1874,14 @@
         "BI rate"
       ],
       "big": true,
-      "id": "54eb25aadc6385b3"
+      "id": "decdccafa6a13300"
     },
     {
-      "title": "Watch UBS' Falconio Pushes Out Expectations for Fed Rate Cut - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPM2JKYkRWQldzWk45OG1LVjJIMXZjbXliX3ROdFZMLUhxYnpiS0lCaDFHZHU0eFdlOFh2WlFhOTNPLXI3M05HSWdEMjlvWGIxbHp3elZOTGtabmNHcE5MbF9KMVlmemlydEhaSXJBWVNYU3lybVRNQ3lwWlN5YXN1YkVtMXN3cE5RWmtiWE83b3hkOHBleEdYYVBZQ1QwSVVUSGpxaGRva3AyaGh1?oc=5",
-      "summary": "Watch UBS' Falconio Pushes Out Expectations for Fed Rate Cut&nbsp;&nbsp;Bloomberg.com",
-      "published": "2026-06-15T07:00:00+00:00",
-      "source": "Bloomberg (via GNews)",
-      "groups": [
-        "Global Finance"
-      ],
-      "matched": [
-        "Fed rate",
-        "rate cut"
-      ],
-      "big": true,
-      "id": "2420f10d59c811a8"
-    },
-    {
-      "title": "President Prabowo Subianto responds to our recent briefing - The Economist",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaFI1T0FDYVJYTlVYanhhUUptdmozWUoxUHgwZ1d2cGdobzBTblVuSmxCMGFOUGg4Nnc5NWhsVmpXdTdTSmZrYkxISkNuZFlUTjJqb2w5YUFIb21XLUgxWDZTZTZaV0NjNjhRMzFBeEx5emhKQ09xOXNxejVCVXNYd3U4VnVJZUNLWmRNeGRqY3ZvVGlFbC13NUdsVU9ZZ3QtLXl2eFl3?oc=5",
-      "summary": "President Prabowo Subianto responds to our recent briefing&nbsp;&nbsp;The Economist",
-      "published": "2026-06-10T07:00:00+00:00",
-      "source": "The Economist (via GNews)",
+      "title": "Tiga Pilar Menjaga Ekonomi Indonesia: Prabowo, Suahasil dan Destry - jatimupdate.id",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOWJkLUxpem1YNVpQMGs3SzEwWVNOLVMxamlhcktxLWNMeGUyeWduUmVXREV0NjhkUFVZeEhsaGV0RjdOdG9FUzV5Ykc0eWZFZU1zRlBfV3QxVnlNUWVPa192OFprTG91ZWNOYVNTdF9CTU9ocS1WSjlxdUhteGpGMWdNNm53aTFISnh6UHNnVmZDNU51SF9kVThxZ0Nqa0E?oc=5",
+      "summary": "Tiga Pilar Menjaga Ekonomi Indonesia: Prabowo, Suahasil dan Destry&nbsp;&nbsp;jatimupdate.id",
+      "published": "2026-09-17T07:00:00+00:00",
+      "source": "GNews – Prabowo APBN",
       "groups": [
         "Government / Policy"
       ],
@@ -1999,75 +1889,170 @@
         "Prabowo"
       ],
       "big": false,
-      "id": "e1155c957b6104d7"
+      "id": "a1a650e79ae38cb5"
     },
     {
-      "title": "Indonesia hikes rates in surprise off-cycle move to prop up sinking rupiah - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNemdGSzNQOFdlajRhaFoxRVM2ejFMQ01sbmhuSGxPdFpNY0JZQWF3RmlCb2NYV0lqMDNBTE5tWHB0MFE2RnVrU3NnUF92VHB1MDdrRjczRGU4MERKalJUSF9NODRWVmx5bzJzT3BIY3JPa1hpeDBlVllieFdWeE53d0hnbDQyZll0MEt4cDJpYm05RU1LR0lWa0NGRUx1RTVQcGRTcm9lcjVpWGFLVGhRYUJkeHY?oc=5",
-      "summary": "Indonesia hikes rates in surprise off-cycle move to prop up sinking rupiah&nbsp;&nbsp;Reuters",
-      "published": "2026-06-09T07:00:00+00:00",
-      "source": "Reuters – Indonesia",
-      "groups": [
-        "Macro / Economy"
-      ],
-      "matched": [
-        "rupiah"
-      ],
-      "big": true,
-      "id": "e92a2739ddb6a4ef"
-    },
-    {
-      "title": "Hassett Says Ending Iran War May Create Room for Fed Rate Cut - Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOS0tZZnFaYVJGRDZEWEs4ekNmM1RIeTBWYVo5WWRraUxTZDI3dUtKMHNjVkVnN2RRa1d5NDlabnhUWV80c1pnQUZFQ2UwOEMtdnBUQXVQVzFXT0JkWVBoaHl0SzlBYjI0elNxQkpiY0t2QnAyMVhVbGZlSW9BSGd5Y2h6Mklmc1djdU44TXRkWGFFNVFMcmEzLTlkeWdTZ3FaNGxkaU9ybm1yOUVBa0U0cDV3?oc=5",
-      "summary": "Hassett Says Ending Iran War May Create Room for Fed Rate Cut&nbsp;&nbsp;Bloomberg",
-      "published": "2026-05-24T07:00:00+00:00",
-      "source": "Bloomberg (via GNews)",
+      "title": "Precious Metals Relinquish Gains Following Fed Rate Increase - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTlFrTzVTN3Jwd0MtUHMwRjJrMzF5d1ZqU2dlTGVCMzZ2T2pZTnMxNXVKV0V2Q3VTQTJmNmp6ZHRqY19rb1VwRERYWWhYanJEakwtanVWUHlLYmxVWk5SdUxELTJrVTRhVmU5bDk3eFBXSnJYUkhvTWlUUmFyNV9wX3BrckdjYTV0bTJWVVVZMHZ3OVN3b0l0eXBBbTM4U0JmNDh1UlVRdw?oc=5",
+      "summary": "Precious Metals Relinquish Gains Following Fed Rate Increase&nbsp;&nbsp;WSJ",
+      "published": "2026-09-16T07:00:00+00:00",
+      "source": "WSJ (via GNews)",
       "groups": [
         "Global Finance"
       ],
       "matched": [
-        "Fed rate",
-        "rate cut"
+        "Fed rate"
       ],
       "big": true,
-      "id": "6bdef5fab18e3708"
+      "id": "5f78461e572be0ad"
     },
     {
-      "title": "Rupiah Tertekan, Bank Indonesia Naikkan BI Rate Jadi 5,25 Persen - Seputar Fakta",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNU0FHaG5UUDIxQXphR00tbWx2VDBPMjJMSm41eFFta1NoV1hQaGlEVnlERkNJTU00aHpDd2JVMVFkbUtWeTdvQWNlb0hqWUNSOFh3TnVZdENlU2l1UTVIRWtjcG1yUUhUSTNnTEZnRGNFUEllQXVSZm1OUFpqRXQ1TktwMF9IWUJZb3pxZ2drbzkwcFZaLTNlSm5ZWmt1TjlyZW5mS2Vn?oc=5",
-      "summary": "Rupiah Tertekan, Bank Indonesia Naikkan BI Rate Jadi 5,25 Persen&nbsp;&nbsp;Seputar Fakta",
-      "published": "2026-05-22T07:00:00+00:00",
+      "title": "Prabowo Targetkan Ekonomi RI Tumbuh 6 Persen di 2027 - CNN Indonesia",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVHZJbFFwd3hwT3N2b2k5ZEZzdmxnVnpINHczV2lVcFNYcXV1eFdKY3Z0UVRMaDN1RHRZTWdKeFFjME1WR0JjaFpkai1RM2JHWVlkWXlUUktSQTFKS2w5dWljLWZwMGUtdjVlMWZWellIaTNMb3JkaWxoOFdPNDlhR042amMtR09FYXR3OEJXYnQtMDgzakVjOTR5QzBuU0JROUNWVjhiSGlodEhZQ2VMdHEycW5yLVnSAbwBQVVfeXFMTzVvc1NCaDRSbGRJUFNmUzhsVl9QalV2U1ZQZnBMandObjI5ODdtdjJXRVdZNU9tN2UxbW9JZmpFSF9RWmk0aVE2VWcyYnEtWE9QSEdXMmhFR1g1M0NqYUJyVS1XTjdGMlZFXzdOaG9lcW5aaFZaOThCaWFVWEU5MVRCQXpCT1hsN1ljSHAyLS1WSmhIQlRRX2gwd2JhS2lKOXRIbmNXQmQ0RGRtRTBNUllsbW5GLTI3djBaQ24?oc=5",
+      "summary": "Prabowo Targetkan Ekonomi RI Tumbuh 6 Persen di 2027&nbsp;&nbsp;CNN Indonesia",
+      "published": "2026-08-14T07:00:00+00:00",
+      "source": "GNews – Prabowo APBN",
+      "groups": [
+        "Government / Policy"
+      ],
+      "matched": [
+        "Prabowo"
+      ],
+      "big": false,
+      "id": "6df753e8e45f2429"
+    },
+    {
+      "title": "Prabowo Ajak Warga Ikut Sensus Ekonomi 2026 - NTVNews.id",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdjZnejF1X09VUEZmZkVoM0VsVXNFTnNMcWF4UFljTm8wWUJkb0FRXzduNWlhcnczNG1mSXB5ZU92a2I4aWhJOHh3UEdrUVdBcklTU3ZuNnpfQldaMmtVUVZ3UUY5V3U2NmplWTB6OTVJZmU3ZjE4MWMtWUxIbWNpeHpsTF94Mnk2SldR?oc=5",
+      "summary": "Prabowo Ajak Warga Ikut Sensus Ekonomi 2026&nbsp;&nbsp;NTVNews.id",
+      "published": "2026-08-14T07:00:00+00:00",
+      "source": "GNews – Prabowo APBN",
+      "groups": [
+        "Government / Policy"
+      ],
+      "matched": [
+        "Prabowo"
+      ],
+      "big": false,
+      "id": "6fb5a7697f7c39f6"
+    },
+    {
+      "title": "Alasan BI Rate Kini Ditahan di Level 5,75%: Jaga Rupiah-Tekan Inflasi - CNBC Indonesia",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWENWV0VTY0Y0QzUtTWMta1BxaFgtQ254cS1ZaVRVMHlaV01rM3pwSTFEQm9zTmg3eDlSeF9PNFUzUk1hR2Z2b3lXUk1iYVQ4VHRWYXA0Mk84R1dIVXpoTDJfSWJJaXZ2R2RnNnBoSnpaWWctX2U4eU5KSnd4cEZBc2ZRX0I2d002YXF2Qld4QkNXVFo0Y1JERGg5MWtjdmdSVWkwX1E5THZ6bTJQOVl3SDJiZEhRa0Ytc3h6Y2pVaTRmczjSAcgBQVVfeXFMT3F2VF9MX3JjUGpoclpJUHFack92X0tnTElKSnRvMXRid2pnOWE2VUNlMDZId3ZQNXZXRV9lZ2hPVjMxZDBwSDk2UTVRaHMzOGFCM0FNbm13VTBzZS1nQ19OaWEwU1Z6TEZUVlF5eGVITWQxU3FjbGhhMkM1TEN3ZV8tbkVvNGVoQzZZSEVHN0VnMWlxVTJoZVdOSVRmUXFCNTQwZ3kzNG03eFJhSUhYTnZKZDJRNjBuVzRONmRxUXhNcHF3dlMxYVc?oc=5",
+      "summary": "Alasan BI Rate Kini Ditahan di Level 5,75%: Jaga Rupiah-Tekan Inflasi&nbsp;&nbsp;CNBC Indonesia",
+      "published": "2026-07-22T07:00:00+00:00",
       "source": "GNews – BI rate rupiah",
       "groups": [
         "Macro / Economy"
       ],
       "matched": [
         "BI rate",
+        "inflasi",
+        "rupiah"
+      ],
+      "big": true,
+      "id": "b07eacd3421f7c56"
+    },
+    {
+      "title": "Canada’s Carney Says Trump Agrees to Talks to Avert New 50% Tariff - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSG1SaEhORW8wemhPRFdVTllEN2E5bjBNM0RYUm9HbjdRY2Y5Y3JWQ0NsR3Rvd0JiUVY3WWE5NUF3RldqZ3QwQ3JWM1Vva09maTlCaER6N05UWlZXdXNZUTByMzQ2UmFoTWJrUkU4Q1BHOEJVY0FIQWtzTnZ4SnpqeTBSU09iOHN6YldpZERVTHRoUmJCUlJ0OUIyVmlReFd4V3BtaXFBNWYtTWVm?oc=5",
+      "summary": "Canada’s Carney Says Trump Agrees to Talks to Avert New 50% Tariff&nbsp;&nbsp;WSJ",
+      "published": "2026-07-21T17:19:26+00:00",
+      "source": "WSJ (via GNews)",
+      "groups": [
+        "Geopolitics",
+        "Global Finance"
+      ],
+      "matched": [
+        "Trump",
+        "tariff"
+      ],
+      "big": false,
+      "id": "931b2c82192a8c0f"
+    },
+    {
+      "title": "Ekonom: Kenaikan BI Rate Jadi Langkah Rasional untuk Jaga Rupiah - CNBC Indonesia",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZy1CdUpkZVdQdXBFdXpKa19aaXJ1R0FRUElhNGlKakVCc3F4eEdZNUdWUVZVNl9mYktHd2hXZmpxeHRJM2lGZlh2azlkS1ZiR211RUJNX3FSd2xJd19KT0tLZW1HaGhXZlhVTzM3SlhKbnVMYmEyNXI0QmpFajJpSllybVNFQU1IOUxhMXN5ODg3RzdoOXBYTjJCdDF2cnJKdzR4NlY1TDhwQWQ2RHNuaDluOTB3SlZXV0N4c0V0WmF2QjTSAcgBQVVfeXFMTkFyRW5MQ0NTVlNBdVk2ajFmUVdrZlM5T1JibjBRVHJqUlg0R1Nob3VHSUZHNzMzdEtNTExqWTFWXzRzRXY3cVdwcmUtSExpeHVXbVVTRDVYYU1lMHVqMnVuM29hUV9TZEtfWlZ6NHV1ZU82VWJQQzVUTHQwcHlHRDVOQWhqckNPekJjS1lmTXNseUJYRTlxUExCWVBvYlN2bWdBZDBkbnhRUXRnSlpXbE5IMmVnX2hLYWNoZXhuLXk3c0lzOFdDZlc?oc=5",
+      "summary": "Ekonom: Kenaikan BI Rate Jadi Langkah Rasional untuk Jaga Rupiah&nbsp;&nbsp;CNBC Indonesia",
+      "published": "2026-06-24T07:00:00+00:00",
+      "source": "GNews – BI rate rupiah",
+      "groups": [
+        "Macro / Economy"
+      ],
+      "matched": [
+        "BI rate",
+        "rupiah"
+      ],
+      "big": true,
+      "id": "b305c4977b79ebd3"
+    },
+    {
+      "title": "BI-Rate Naik 25 Bps Jadi 5,75%, Bank Indonesia Perkuat Stabilitas Rupiah - Ajaib",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNlpWQ20wYXZiZmtIemJkX2tmZzVaY29RVW1sTnN6Yld0dGs3RVdLbFJGOEpEVXJvWFFON3VMc2NQd19FMGtNd3RCbVlmT0h1MGowWUF0WDQ0anQ0WmZnbjREaVB4cUtSOHBaTmd0SEN2eHd2OXQzaERSRHdvQWx2VmQ2VFEtZTBnZUhLNWp1YmU2eldUME8wT0llZVJSa2RHeGV1NWxzaw?oc=5",
+      "summary": "BI-Rate Naik 25 Bps Jadi 5,75%, Bank Indonesia Perkuat Stabilitas Rupiah&nbsp;&nbsp;Ajaib",
+      "published": "2026-06-18T07:00:00+00:00",
+      "source": "GNews – BI rate rupiah",
+      "groups": [
+        "Macro / Economy"
+      ],
+      "matched": [
         "Bank Indonesia",
         "rupiah"
       ],
       "big": true,
-      "id": "cfbd77ac4fd860bf"
+      "id": "32277d0006ebc145"
     },
     {
-      "title": "Defisit APBN 2027 Ditargetkan Maksimal 2,4 Persen dari Ekonomi Nasional - AFU.id",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQczB3RHNYTm9iV0VYdTFOZWl4QUI3QnVtWTJsdTlmekozR2VtODhtWHVPekxPNThFQnZMN0N2c2M0RU9XRlMwckhQTzZoNTdBa1dadnlyVmJKNjUtdEVJMEdsdVRxc2swbnhPbmk3cEJ3M2RYOV9vdXB0Q1pzNGwzRXlBaG5POFJKYzhhM09JLWRDS2JUdHRhaQ?oc=5",
-      "summary": "Defisit APBN 2027 Ditargetkan Maksimal 2,4 Persen dari Ekonomi Nasional&nbsp;&nbsp;AFU.id",
-      "published": "2026-05-20T07:00:00+00:00",
-      "source": "GNews – Prabowo APBN",
+      "title": "Indonesia’s weakening markets and economy have a personality problem – Prabowo’s - The Business Times",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNzdyM05UMWxIVXo3eEptSmRhQzY1SUxTcE5MUGZ6RjFhbTEyalpGZnp5V2V0VGxDazNpbWVuQ0xndmd3Zl9JQ1dWTGtqX050QzkwOFdra21IM1F4bTVYNkVvcUxkb2plbzhKLUozczU1eFlBbG5nY3ZzRjF0TUpxdzViRUJaU2U4STlQMzZwZ25VTXpOS3VKV1o4RE9hTk95elBrRUk2YXktdTVQb0VRTTkyWjhBNTRvWFVEY0F5Um9mMDdYU0E?oc=5",
+      "summary": "Indonesia’s weakening markets and economy have a personality problem – Prabowo’s&nbsp;&nbsp;The Business Times",
+      "published": "2026-06-12T07:00:00+00:00",
+      "source": "Financial Times (via GNews)",
       "groups": [
         "Government / Policy"
       ],
       "matched": [
-        "APBN"
+        "Prabowo"
       ],
-      "big": true,
-      "id": "2b926579666e83df"
+      "big": false,
+      "id": "835f19fccefbf14c"
     },
     {
-      "title": "Rincian Asumsi Makro Ekonomi dan RAPBN 2027 yang Diumumkan Prabowo - Liputan6.com",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPa0dXVnR1cHVkeFJ3RWVNOUxoMjAxRUx6M3hJR0QtR0VOcTE4eDBWWlRLdTIyd3VaUjlGdnVuMTVWV1J5Rm1haUhZeU1BVTh3ODE3Y0d0UU92QXctOEZCaHowVDN1OGNOdkhoaHItdG8xYTdzdG9ITGw1a3phSGdBUkJ0SnZYTU9PcjdXOUUyQ0diNW1laV95RU1tT2VBdTZ1LU90OHlnQ2xKcXZFSnc3WtIBpgFBVV95cUxQSl8xZC1FMHpBbHBVbXk0VkRRN0MxWFY5ZERIdnBQUTZjZS1CZlB2cm1XZHpoNkp0dlBSa1BVQkRZWS1jRlE1eUhVSkN4cmNqMmVnVGVrc194bEpMZ2EwaXdvRzRac3FZa3BHd1pZSVk3aXFRX1UxX3VvYXhCeDg5T2pNeDBMOVlGTS1fTnJRcmdYRjg0S2Y0TXdjSlJOTWhlcXhhdmVB?oc=5",
-      "summary": "Rincian Asumsi Makro Ekonomi dan RAPBN 2027 yang Diumumkan Prabowo&nbsp;&nbsp;Liputan6.com",
+      "title": "BI Naikkan Suku Bunga ke 5,50%, Rupiah dan Inflasi Jadi Pertimbangan Utama - MUC Consulting",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRHBKUTlfTzNCdXRhVVVaWmN5c1lKZ2dYd0NjdTBsWWR6cDdJdzJzUThEQkwwVWdQTHEwWHJKR3hiNk1mWVpza0ZsdmoyY01CSGJOQV9ubmJJcnhMWHl1TV9rb0dETTcwY0xBYXhmLXd2cGs3dE5veWp4cjFIdkNmSnZlX2FqSVN1RFpXQWJoSm9aZmlnRjZ5VlFBRlludTl2RVE?oc=5",
+      "summary": "BI Naikkan Suku Bunga ke 5,50%, Rupiah dan Inflasi Jadi Pertimbangan Utama&nbsp;&nbsp;MUC Consulting",
+      "published": "2026-06-10T07:00:00+00:00",
+      "source": "GNews – BI rate rupiah",
+      "groups": [
+        "Macro / Economy"
+      ],
+      "matched": [
+        "inflasi",
+        "rupiah",
+        "suku bunga"
+      ],
+      "big": true,
+      "id": "7910b44657b9c6d0"
+    },
+    {
+      "title": "Suku bunga acuan naik: Cicilan akan naik, kelas menengah bersiap turun kelas - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ac0NMaWpJWEloZ2gycV9XeEFlYTV4UWNVQVFmSlJVQUxhTlUxM0s4TnM1ME5kNFhUZUlzZFBzWlRBbjFlc3dVZW10QmNNUTh3dDJvYU9XUE9lcWZJT3lXetIBZkFVX3lxTFA2Ym9ybEdPckR0REFTRkRlTVBwSmlTVXZhMk1yU2lOWDNIVTRILXlaMnk0SDA0T2Q4MHl0M2tBMWItc2FVNklLTHhNaDdHR19JVS1xX3J5bW1XcHUwMTRPZTVwaF81Zw?oc=5",
+      "summary": "Suku bunga acuan naik: Cicilan akan naik, kelas menengah bersiap turun kelas&nbsp;&nbsp;BBC",
+      "published": "2026-05-22T07:00:00+00:00",
+      "source": "GNews – BI rate rupiah",
+      "groups": [
+        "Macro / Economy"
+      ],
+      "matched": [
+        "suku bunga"
+      ],
+      "big": true,
+      "id": "edd56b8dd7332bf0"
+    },
+    {
+      "title": "Prabowo target defisit maksimal 2,4 persen dari PDB pada RAPBN 2027 - ANTARA News Jambi",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUzd1UDJqaHV2OEpjVGxuV0Z6VFBZRUZxcFRrX1UxQXFwNHMtV0FoTzlYYi1YVEhKaWVHMktPMUZXai1pQjd1MjBqdm8wSEcxM1lHVy1MalNDNFowemlZNVAxZzlDbUl6WUhESTNfLS1SeHppTFRyczJzdVNaUDJkZGE3VWFaNHBfNl9wYmZqb0tQQUsxV25hS2g4NXZKeUZqbGFMMkV5aGI5ZXJia3fSAbMBQVVfeXFMTnhyT3h4Z2N2OW9Sa3NEQ3J4eDQ1MEszYmZkcnpsMW9VUW1oN3NZT3RndjNCSU1lY3Z1R19qMEoyLXlRdU9DeVdwckdDdXc2WndGcnEzQkZEYV9uTTJDTllNaGdyUXp6bW80dkhMRG80OUY3M0VtNmJMQmwwUVpCSzhja3B2MWRGY0RnS2hDWXNDZ1Z6OVpuamRZOXhkb1hZdENoZU1lVFpoVHdreHhTVDJBTHc?oc=5",
+      "summary": "Prabowo target defisit maksimal 2,4 persen dari PDB pada RAPBN 2027&nbsp;&nbsp;ANTARA News Jambi",
       "published": "2026-05-20T07:00:00+00:00",
       "source": "GNews – Prabowo APBN",
       "groups": [
@@ -2077,204 +2062,59 @@
         "Prabowo"
       ],
       "big": false,
-      "id": "09cf36c345ef18f1"
+      "id": "b90361f2dca10b0d"
     },
     {
-      "title": "IHSG Dibuka Loyo Menanti Pidato Prabowo soal APBN 2027 - detikFinance",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ2JSMVVxNlFBWlpPclF3WXBTVTkyVWw2TTJWMFpBNWtZN24wVDhMRV9RNTJqVDhFaHhoVW1nS1hDaEh5V09EYS01LXZmWUIyZWJuM1JaeVd2Y3ZrRTM2emllLXRvcTlnU0p0cjFPTmRtc0wwYnYwLXNZNWZZN0NVVXdmVG5ZMzQxSkF5a3BoQ2U5bWQxekFfMjlzZ2N4cEFTMENNdVlyaU9PQdIBrwFBVV95cUxPMThsN284ZUc1ZG0wcDdKN2hRbmo1SVlsTThLQ0xlVFVsSGxsWEc2cVJQenloVmZUZUNrOVZNdXNNS3JaRENkRnQ3X0VKSlI2Y2R4dTBNaDZreFJBVkFJY2JCRU80ZHBtVXJnNWRNNXNuUm00Q1U3UGJ2X0ptbEVXSmlKa2JhRExIRUp3emg0clFkSG1HRmpQMFMwb3VPNkpUdG9IbU5Db1A5Nzc4NUF3?oc=5",
-      "summary": "IHSG Dibuka Loyo Menanti Pidato Prabowo soal APBN 2027&nbsp;&nbsp;detikFinance",
-      "published": "2026-05-20T07:00:00+00:00",
+      "title": "Indonesia rupiah hits new record low despite currency intervention, president downplays fall - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNN25XMnF0TzRQN0pkZWVhZ0x0cVBFRDl5TlBYbWtycHVRdHVIOUxSeG5LTldUVDBKa0VkWUV0NEVjVk05X29FdEJLUE91R096T1BONXRIV1d2ZlVTczA3WExfUm1CdWx0a1FyRUpjU0YwZG5TaVlPR2JKY3YxQWpRQ0NTSkUwYmtpOVJyWG5memVRWkQxT2xEY1MxRGZoVFgtU3ZwWkhTNkl1RUpfbEFNUEtMZTJXZ19seFR5MjBaZ3VWM2IwUTRlQw?oc=5",
+      "summary": "Indonesia rupiah hits new record low despite currency intervention, president downplays fall&nbsp;&nbsp;Reuters",
+      "published": "2026-05-18T07:00:00+00:00",
+      "source": "Reuters – Indonesia",
+      "groups": [
+        "Macro / Economy"
+      ],
+      "matched": [
+        "rupiah"
+      ],
+      "big": true,
+      "id": "a34e4ed4ff6edb0c"
+    },
+    {
+      "title": "Why Fed Rate-Cut Prospects Have Dimmed, With or Without a Cease-Fire - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOX25tMUJPNlgzVWlKQ01UdGFlVVFXRlBsYklKNVd0R2YxdTMtQnJ6YmJKT01mVjF5aFZJUG9nTk5uS0d0NTVwNjk0OWpsVkFOdGJEWlM4cS1QTlZoaHVxbFJLMzNicnJoakNtQ1E3bTJWTzBlN0d1eWtPYTcxb3BFcjdPSHlySklQeWk5N3Aya0E0LVE?oc=5",
+      "summary": "Why Fed Rate-Cut Prospects Have Dimmed, With or Without a Cease-Fire&nbsp;&nbsp;WSJ",
+      "published": "2026-04-09T07:00:00+00:00",
+      "source": "WSJ (via GNews)",
+      "groups": [
+        "Global Finance"
+      ],
+      "matched": [
+        "Fed rate"
+      ],
+      "big": true,
+      "id": "e3fdd4c05607de21"
+    },
+    {
+      "title": "APBN Terancam Tekor, Prabowo Kaji WFH ASN - kontan.co.id",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBnZ29jdmRaQmRkVUhTZl80dE9PM2FRQjJJck15VFhzYVVpYmVuM2lWUGZld2trTkhwYTAwbEF4Qi1raGVZRDQxRUMtV0JpVE9GUXZQU01iNWQxZm9aM09fMzBjTzhGdTJHTXUxY0RpUUIxOXJEM2hyeDg4X0bSAXpBVV95cUxOQ0doRzRJdm4ycXU5NURSeEhSTkpVb0tESFV6cU43UlVSQVJCR2VocWVPLTlmZWhaQ3hQRm9hWTVWeUo5cXRtalVVUEZWNnFWcGI2c0sxRmdzYWN3dU9QaXdvR05HLUFGREtxaUNHZWhSSF9GNUZPSUdXdw?oc=5",
+      "summary": "APBN Terancam Tekor, Prabowo Kaji WFH ASN&nbsp;&nbsp;kontan.co.id",
+      "published": "2026-03-15T07:00:00+00:00",
       "source": "GNews – Prabowo APBN",
       "groups": [
-        "Government / Policy",
-        "Macro / Economy"
+        "Government / Policy"
       ],
       "matched": [
         "APBN",
-        "IHSG",
         "Prabowo"
       ],
       "big": true,
-      "id": "c4d0cca6d89a350f"
+      "id": "4a37fdc91f1fde78"
     },
     {
-      "title": "Indonesia central bank to tighten rules again on dollar-buying to support rupiah - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOLVN6MzJOV3AyT3EyaU1Sa0txZ1pjSldEYlc5cm9zUl94d3hfSWNIMFRYUWducWFkSGkwR1FPZUlFd3ZMdzVobXNBc0UtNFJjN0dRTkwtTTRxTmpHa3FOSGVMcmx5TUlxSG1hb1pXRnI2dTRtT2hkZXRzaGMzd0dpWS1BSUlqLWdkanJ3c25HRW9mSGFKY1lORnBFaGRyNEhOTlJBcXpKZzdyVl9aYUtWbjNkTmxrRUVZWDJKZC1YOUxlMVBM?oc=5",
-      "summary": "Indonesia central bank to tighten rules again on dollar-buying to support rupiah&nbsp;&nbsp;Reuters",
-      "published": "2026-05-05T07:00:00+00:00",
-      "source": "Reuters – Indonesia",
-      "groups": [
-        "Macro / Economy"
-      ],
-      "matched": [
-        "rupiah"
-      ],
-      "big": true,
-      "id": "028d03c11e202372"
-    },
-    {
-      "title": "Indonesia's Upstart Sovereign Fund Stumbles Through Turbulent Year - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNR3BPMUt4eE8wcEJyX25VS1ZjblFLblhLb3VxbnJ4TjlNRnNOOE5rbzBHRHNnNk1GSi15Z1JYc0dOZTNNWEVoRWpxcUlpWm9Wal9kOXZub3pHOGFDNUg3dlFBQXp5V093TVBrUFI2cmc2RUlJU0Jzam5sS1pxamgtQm0zYjdKWDA2dDlTYWY5X3hKLXNJZW1YbEdqV3dWaTNfZU5QdGJWY01QU1dNbVppT3lveUhTRFhOR0M5M1VVUQ?oc=5",
-      "summary": "Indonesia's Upstart Sovereign Fund Stumbles Through Turbulent Year&nbsp;&nbsp;Bloomberg.com",
-      "published": "2026-03-16T07:00:00+00:00",
-      "source": "Bloomberg (via GNews)",
-      "groups": [
-        "Macro / Economy"
-      ],
-      "matched": [
-        "sovereign"
-      ],
-      "big": false,
-      "id": "c1108a68eeff79fb"
-    },
-    {
-      "title": "How Companies Can Manage Tariff Risks and Complexities - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNV2J5TjY4OFFEc0J5TnBDR19qUmZyQ0JBYnYtRWxDMlBNMEJPNE84ZElGTEc4RGpHdGoyQy1lZGR2WmtMR0wtQ2ltVUdVQ2s5LXJZWDhBVTQ0T0tGRTNkcVEtVDJnVktzLWhoamh3SG0zVXZfS01KQUQzbGVCYzJob0hTeGJKNVpGUzRKZ0xlTGFkNWVLNzBj?oc=5",
-      "summary": "How Companies Can Manage Tariff Risks and Complexities&nbsp;&nbsp;WSJ",
-      "published": "2026-02-26T08:00:00+00:00",
-      "source": "WSJ (via GNews)",
-      "groups": [
-        "Global Finance"
-      ],
-      "matched": [
-        "tariff"
-      ],
-      "big": false,
-      "id": "522c865b14b47aa8"
-    },
-    {
-      "title": "Beijing Sees Opening in U.S. Trade War After Court Blunts Trump’s Tariff Weapon - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNb3F5SFlQNmNoSFh0aGszcVZwY3FWT0phM1pxQkdVSDIyaWpMSWQyMHBFdkxEeHNyUkFONWFDdmxVWGIzeDVla3RNenpibnFpdEhsUjRTcTVJNlhnQzNSaXlMWTBLeHhhbXpITG5JcVlua2VvVklaZUpPRDAyTmVGOTdGXzJiVnRua1BiTVFXbHY5amlra3VRNV8zYlhIM3N5aHdzRUo3ZmhzVzhOTEFNYm1VNEgyMGFnYnc?oc=5",
-      "summary": "Beijing Sees Opening in U.S. Trade War After Court Blunts Trump’s Tariff Weapon&nbsp;&nbsp;WSJ",
-      "published": "2026-02-23T08:00:00+00:00",
-      "source": "WSJ (via GNews)",
-      "groups": [
-        "Geopolitics",
-        "Global Finance"
-      ],
-      "matched": [
-        "Trump",
-        "tariff",
-        "trade war"
-      ],
-      "big": true,
-      "id": "09944af2b4eaabcd"
-    },
-    {
-      "title": "Tariff Ruling Brings Little Comfort Overseas - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNV3NJdElkakRNUXl4bWhfeWZTMUtzdXFEUlRMeFRQR29YalNEeFNpZWdqY1c3U2N3YUFTVUtMd1lmVGFTSGJNRkllOVpBVHNLcElBcGZGRDJHR3Y1SFR2VDVpVi1qUktnZlE5ckpHNWN0R3hYVTIzdlNuVE1KcG5fSXFVR2xGWHU4enN2R215V20?oc=5",
-      "summary": "Tariff Ruling Brings Little Comfort Overseas&nbsp;&nbsp;WSJ",
-      "published": "2026-02-21T08:00:00+00:00",
-      "source": "WSJ (via GNews)",
-      "groups": [
-        "Global Finance"
-      ],
-      "matched": [
-        "tariff"
-      ],
-      "big": false,
-      "id": "7a7da8deec72108c"
-    },
-    {
-      "title": "Indonesia plans a bill to redenominate rupiah currency - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeU1tR0RsWHpfUDFDcUsxcmpkWk5kcTBDSkRpakw0M1E0Z2tsSHpaYW1rNTltdnRVek9qcUFKU2xpQUtTYmlCSVBtbnZITFZXbEZ2RUJlWUs4b3JNRGdhcUZSME5pSjJjc3d6NWpmSzVvWWY3RVp5NXNzaG1OSlZWTldRbU05aktxNHRoNWRfYm10RTJYYkZ6ckpsUUZUYU1SemUzMXBGQQ?oc=5",
-      "summary": "Indonesia plans a bill to redenominate rupiah currency&nbsp;&nbsp;Reuters",
-      "published": "2025-11-07T08:00:00+00:00",
-      "source": "Reuters – Indonesia",
-      "groups": [
-        "Macro / Economy"
-      ],
-      "matched": [
-        "rupiah"
-      ],
-      "big": true,
-      "id": "33733b807cff62f9"
-    },
-    {
-      "title": "Trump’s Big Tariff Task in Asia Is to Close the Deal - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE14cTZJUDU4UXRnRjFBQzhCbUdNSmlBZnpoUHp1elltOF9xek4zcUt2YlIteGJtMk51d2Rwc2VkUlREOUtSdnBpenFNYUM3d2RJS0FDbFhzRWNwM2xFZzd2ZGU0LWFXMXZlOHJESGYxS3EtSHRRNGc?oc=5",
-      "summary": "Trump’s Big Tariff Task in Asia Is to Close the Deal&nbsp;&nbsp;WSJ",
-      "published": "2025-10-28T07:00:00+00:00",
-      "source": "WSJ (via GNews)",
-      "groups": [
-        "Geopolitics",
-        "Global Finance"
-      ],
-      "matched": [
-        "Trump",
-        "tariff"
-      ],
-      "big": false,
-      "id": "604c03a285492588"
-    },
-    {
-      "title": "Before Trump, Indonesia Had Another Trade Headache: China (Published 2025) - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE12RGkyR0hvWlRzM3k0eXZiSFl5ZzJwZkUtcnBpUWdWU2lIYzZWRnZKdmtIZXFUemtSUXI5SE83X0xqanB2cXlSYkdPY0UtUTBuRXlJa1RxWTFmbC1KMDV0djZuZzhKeDlDZi1CamVjYUt6ZE1FSU9mR2pB?oc=5",
-      "summary": "Before Trump, Indonesia Had Another Trade Headache: China (Published 2025)&nbsp;&nbsp;The New York Times",
-      "published": "2025-07-18T07:00:00+00:00",
-      "source": "Financial Times (via GNews)",
-      "groups": [
-        "Geopolitics"
-      ],
-      "matched": [
-        "Trump"
-      ],
-      "big": false,
-      "id": "c074d3d5b9577eef"
-    },
-    {
-      "title": "Think Splitting a Check Is Tough? Try Splitting a Tariff - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNVFJMmtRWXJiUFZ2ZXoxUUc2ZlVwSy1lTkJoSm4xWXRtUmhybmtSYUxwNzNpNm16TkYyS0lNTV90TE1vUklyRlkzazdrdWh2TDdaRXMxMHQza0RSUHd4Tmg5QWVGOXlSZ0N3WjBPU1RlOE53NV9CM1EySjlMWm9tT2F4dXotX1JVUEVkLXozOXZnQ2dtSFVLNUhrRHI?oc=5",
-      "summary": "Think Splitting a Check Is Tough? Try Splitting a Tariff&nbsp;&nbsp;WSJ",
-      "published": "2025-06-06T07:00:00+00:00",
-      "source": "WSJ (via GNews)",
-      "groups": [
-        "Global Finance"
-      ],
-      "matched": [
-        "tariff"
-      ],
-      "big": false,
-      "id": "117f6fdfe8a299f0"
-    },
-    {
-      "title": "Trump’s Planned Hollywood Tariff Rattles Studios and Streamers - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYmlYT1Z2UFBsUG1OQVNkWnJ4SzZJZjE3MzJDNVpybFFLRkFoMnlRS1U4SGpRd2t0M3hqVmRJeUVESFk4cl9uZFREZDZHSlV2YVVJc1B2dDhfeDkwTURoRTNTdHVwaGI2cWJiUG5Vbl9ocDlwUm83UDVkZk1wMEZKQVRQZHF5Y3Q1NUt2dWNUX0NKYkRGOVVnb3RWOA?oc=5",
-      "summary": "Trump’s Planned Hollywood Tariff Rattles Studios and Streamers&nbsp;&nbsp;WSJ",
-      "published": "2025-05-05T07:00:00+00:00",
-      "source": "WSJ (via GNews)",
-      "groups": [
-        "Geopolitics",
-        "Global Finance"
-      ],
-      "matched": [
-        "Trump",
-        "tariff"
-      ],
-      "big": false,
-      "id": "4ac2c7ca62fc4830"
-    },
-    {
-      "title": "Warren Buffett, Mum So Far on the Trade War, Steps Up to the Mic - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWER1WlVRMkhWWVVOZ1dPZHlCdFU2WkpwZVYtdjRpR1hyUHVHVklyNlhITXlGekp2Q0pHT3k3b2Y0aEJxYnI5VVQwdjAxWWJVbHYxbkllcWRDTkpfVVNTeTBmRVpKSHFIb2VmYWxSLW9Cd1RQWkhtZHBrVkVGWDNFVGh5UFptNGJEMjJnYg?oc=5",
-      "summary": "Warren Buffett, Mum So Far on the Trade War, Steps Up to the Mic&nbsp;&nbsp;WSJ",
-      "published": "2025-05-02T07:00:00+00:00",
-      "source": "WSJ (via GNews)",
-      "groups": [
-        "Geopolitics",
-        "Global Finance"
-      ],
-      "matched": [
-        "trade war"
-      ],
-      "big": true,
-      "id": "8979881705d6dac0"
-    },
-    {
-      "title": "Bank Indonesia says ready to stabilise rupiah, which is near 27-year low - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPX3A4LWU3TkgxMUl1NjV3RVZYWVhSeFRUR2xMbVJwdDFSODRHT0htUmZzaEpaRjhLQnkzalgycVhqc19Pbm45QU5lT05WUERpNEFHeG5NOTU5bmgwQTdIY1lOQWxPUnU5Z3B3YXFnQlN2ekZGMkExN2JRaUVrTUR5NUZhVkZJc21vU2RmclBEclJyTm83TGpsSmpNdDZmLWw0U3lzVWNIc1VCM2c3YTdlOVVwbnk0WDhYWlg0b2MySkJaY2dv?oc=5",
-      "summary": "Bank Indonesia says ready to stabilise rupiah, which is near 27-year low&nbsp;&nbsp;Reuters",
-      "published": "2025-03-26T07:00:00+00:00",
+      "title": "Bank Indonesia holds rates steady, focus remains on 'undervalued' rupiah - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTFZ6R2NMeEwxLTl0aHdWNVVIZFFsQW1tTUtQTWVMTGJQQTVsZTFqMzZoNXNrby1CbVpPYUZvOHZXTE1uUGZwel9KVGFXbGxwaXBzNXFwRi1KTDZhYmYzeG5rb3dSM2NxVmdKY1pVT0pvMU5vU1FNUERvQ0ZyZEdQUmQ5YklpRHA0THdHNElCWmlOdGpDQmhYU3JRakZHeWl3N0FKSExWVXdrLXk5WDJaZmQyUEVIZ25ubnFjLUhB?oc=5",
+      "summary": "Bank Indonesia holds rates steady, focus remains on 'undervalued' rupiah&nbsp;&nbsp;Reuters",
+      "published": "2026-02-19T08:00:00+00:00",
       "source": "Reuters – Indonesia",
       "groups": [
         "Macro / Economy"
@@ -2284,38 +2124,196 @@
         "rupiah"
       ],
       "big": true,
-      "id": "4eff6cefcb60704c"
+      "id": "1fc976e2b5621ece"
     },
     {
-      "title": "Jokowi boosts policy support for Prabowo as Indonesia vote nears - Nikkei Asia",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUEtIQnFoLVRYd2ppN0QwbDRhSGp6dzhWbXhxOEtMU2RiSW5PTnhESmcxYVB0QVNaNDdrSUN3MmFEQ2d1VlhGclU1UklFNlRVWDZlaHE2SVhZZTRZWjlBMERHT2hBV0Izc0lFWnh2U1k4bHJfcXlPeG91cUxRVUNzd1liRy1aN01ZNUZDZHVkanQ2WmZ0ZnNTc0VrMjNJc2wzRVZ0aHBlTGI0NEtYUEl2bk8tUnVfVlk?oc=5",
-      "summary": "Jokowi boosts policy support for Prabowo as Indonesia vote nears&nbsp;&nbsp;Nikkei Asia",
-      "published": "2024-01-15T08:00:00+00:00",
-      "source": "Nikkei Asia (via GNews)",
+      "title": "European Luxury Stocks Slump on Trump’s Tariff Threat - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbENmR1RmZTZVVUo1S1ZkcXphQV9jeHRXM2l0eE9EVUFhcTUtZjRCN1Vka3ZUUDN0Ym9WQlFidGNOcEJQQW9BeVViazZVLTlkQmRlWmdKY01fYVIyOHV3dUlmTDlmOVVlV29nRnkwRWRfTEFFVXhqOUlBSUN5SzB3RGgxSHI0eDQ3d2ppaEVDSGt3MGlyN3ZSOU10UUpqUQ?oc=5",
+      "summary": "European Luxury Stocks Slump on Trump’s Tariff Threat&nbsp;&nbsp;WSJ",
+      "published": "2026-01-19T08:00:00+00:00",
+      "source": "WSJ (via GNews)",
       "groups": [
-        "Government / Policy"
+        "Geopolitics",
+        "Global Finance"
       ],
       "matched": [
-        "Prabowo"
+        "Trump",
+        "tariff"
       ],
       "big": false,
-      "id": "b406cb6c116836d4"
+      "id": "42699f30f7b7f0e6"
     },
     {
-      "title": "Historical comparison of East Asia rate movements during Fed rate hikes - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRkJCODFJWmEtUjdxYXdQRExSU004N1h0Zld5OGpFazBQbVZreTU2WURGQ0lNMk94UW1rVWhFY1FjVmM0YkxSb0oxQ004a2gyOGlQUldydl9iY0NMODRQc0w4MjRHTWNQZHVwSGZqTGtJRjd0QnU3dlQ5VTBfUDhicThQQVVxb2pjVGRmX01wczA3Wlo5OVBMVF9OdU1BdHVsMHRweHh0bFBkcE1YUWxyWDZZN1JnYlowT256ajJkREhNemM?oc=5",
-      "summary": "Historical comparison of East Asia rate movements during Fed rate hikes&nbsp;&nbsp;Bloomberg.com",
-      "published": "2022-07-27T07:00:00+00:00",
+      "title": "Bank Indonesia will bring rupiah to trade at 16,500 per dollar next year, governor says - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQeWdXT0p4WGFBcXZ5UDNWeElEbmJWT1B2Tnh6RU5tTENpTUJrVzFJUldaaWFNU3UweUh1YVlSMVNBMlVpalViNFBzdjBvNnFVbVNDZjZJSmxaR3pWUEhIY3c4OEdSd0lhUjZTY3BwVVZaYjJhWTBZOWN1TEl2X0Zacll6WFJjTTYxLVNvOEI4RXd1MFZpVHVyaTk3U3FBb2lmMUNmN2RrVUYyb1U1eThPenJDMzQxRFVCbVF2WFFvS21HZm5kci1ydG82bnVLcU0?oc=5",
+      "summary": "Bank Indonesia will bring rupiah to trade at 16,500 per dollar next year, governor says&nbsp;&nbsp;Reuters",
+      "published": "2025-11-30T08:00:00+00:00",
+      "source": "Reuters – Indonesia",
+      "groups": [
+        "Macro / Economy"
+      ],
+      "matched": [
+        "Bank Indonesia",
+        "rupiah"
+      ],
+      "big": true,
+      "id": "e22a73c2b570ab20"
+    },
+    {
+      "title": "The Canada-U.S. Trade War Is Pushing Carney Closer to Xi - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUEpES2FtdkdEeXk4dVNQbDMyZ2c4WG1wMkFLM1hIZTV5a1VuSVFNV05RM19PMTBqbGxaWEdVMS1OX1BfZGxpRnhmR090bzFlam50S0R2TS16MVMtUlQ2Yi1pZzhxeWRTQVA1ei1MdDF2eldJaS05MFA5Z3V3SEpQNXN0Z0xXaGFUckI4?oc=5",
+      "summary": "The Canada-U.S. Trade War Is Pushing Carney Closer to Xi&nbsp;&nbsp;WSJ",
+      "published": "2025-10-30T07:00:00+00:00",
+      "source": "WSJ (via GNews)",
+      "groups": [
+        "Geopolitics",
+        "Global Finance"
+      ],
+      "matched": [
+        "trade war"
+      ],
+      "big": true,
+      "id": "c2000f656a5a7b0e"
+    },
+    {
+      "title": "Indonesia's Pertamina NRE preparing country's first nuclear energy project - Nikkei Asia",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVDNUVmFwTExqYktQV2ZmLWhfRHV5ZksxNHM0Y09ueDR6ZHF4UHVZV2ZOVGpsaC1KQTBhMklaQUJJaHZZSnM0R0pNWmpiR1UweG02ZHE3bjRRbjZwWl9ST1A0SWJuck1fbFpuaDhxZUdrV082OUpQUGdNOXJDdFRnTWgwMm1MTGFycjV1QlRFbEdlODdVaXJaNTRLVF9vMGRhbmoyRVNPT1RveHhZekM3c2dPVEw?oc=5",
+      "summary": "Indonesia's Pertamina NRE preparing country's first nuclear energy project&nbsp;&nbsp;Nikkei Asia",
+      "published": "2025-06-27T07:00:00+00:00",
+      "source": "Nikkei Asia (via GNews)",
+      "groups": [
+        "Commodity / Energy Policy"
+      ],
+      "matched": [
+        "Pertamina"
+      ],
+      "big": false,
+      "id": "d659b8dac321b137"
+    },
+    {
+      "title": "Supply Chains Become New Battleground in the Global Trade War - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNkxpejVPSk85NjR1YVlaVngwSjBVNmFzVTZiU0tSWkxiMVZNdFNwTThyS3ZFV1c0aVB1R3hpVW5UVHFiTWNwLWQ4dTBSTUwydGJuTmNUd05iZFBfQzIyanZLOHlOSnpJZlYyTWwtaF9tNWlYTkJoSlktMzlVWWctXw?oc=5",
+      "summary": "Supply Chains Become New Battleground in the Global Trade War&nbsp;&nbsp;WSJ",
+      "published": "2025-06-11T07:00:00+00:00",
+      "source": "WSJ (via GNews)",
+      "groups": [
+        "Geopolitics",
+        "Global Finance"
+      ],
+      "matched": [
+        "supply chain",
+        "trade war"
+      ],
+      "big": true,
+      "id": "aa6978602a752e35"
+    },
+    {
+      "title": "HP to Raise Prices, Shift More Production Out of China Amid Tariff Pressure - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQlhLakFVbzZ6dUdKMzdwZkV3Wm12ZlQ1RGhwMjRNNTJQQV9aOGFuV0hzV0g3SkRyczBPT0Z1RjVEN0d3T0E2Q0lKVEVkcnJnUktrc3o3ZkRyazYzZmRfMmFudGkyR0tKczhKTEJQLVNLUFhPRnNRRUJyQmZLd1V5QWt2M1VtVkNlbnFud0FSdGdQRnczVXlEMDJHUGxxaUJTcWFJUXFNRy00N1lFZlNfXzJoc0tqdVNqTTJBTlRB?oc=5",
+      "summary": "HP to Raise Prices, Shift More Production Out of China Amid Tariff Pressure&nbsp;&nbsp;WSJ",
+      "published": "2025-05-29T07:00:00+00:00",
+      "source": "WSJ (via GNews)",
+      "groups": [
+        "Global Finance"
+      ],
+      "matched": [
+        "tariff"
+      ],
+      "big": false,
+      "id": "b8d75e64585fd2d0"
+    },
+    {
+      "title": "America Inc. Slashes Spending as Tariff Uncertainty Swirls - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1zU3BhY2xiZTlIREx0cmRkaS1NaW9Lc1R5Q1RKbWU5aVVEMXJicDVXLTlwVnk0YURQSVItXzdsNFUwSF8xbkNlVDZCYkJ3WFZxN0wwR3BETUhZdzVVU0N0R1RnV3hYSkdzTXNWSXRPeGdxU1hVaGZIag?oc=5",
+      "summary": "America Inc. Slashes Spending as Tariff Uncertainty Swirls&nbsp;&nbsp;WSJ",
+      "published": "2025-04-27T07:00:00+00:00",
+      "source": "WSJ (via GNews)",
+      "groups": [
+        "Global Finance"
+      ],
+      "matched": [
+        "tariff"
+      ],
+      "big": false,
+      "id": "321a6d2b6f94c6ef"
+    },
+    {
+      "title": "ARROWSTREET INVESTMENT TRUST - Arrowstreet Emerging Market Alpha Extension Trust Fund - Bloomberg LEI",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1WaXFLMHNaazZFMFdJeUEzZkhnbFoyc2FXUWJJbFhyWE9ZRjRDSFV2VlY0dXdnR3lPZkpxemUwT1BISVEtdDlXMlRaSE5QOFUyajhsbTZVLTVxMHdpb0hrNVo2RGRnQkk?oc=5",
+      "summary": "ARROWSTREET INVESTMENT TRUST - Arrowstreet Emerging Market Alpha Extension Trust Fund&nbsp;&nbsp;Bloomberg LEI",
+      "published": "2025-03-10T13:45:51+00:00",
       "source": "Bloomberg (via GNews)",
+      "groups": [
+        "Global Finance"
+      ],
+      "matched": [
+        "emerging market"
+      ],
+      "big": false,
+      "id": "2027a8e539f1249c"
+    },
+    {
+      "title": "China’s Strategy in Trade War: Threaten U.S. Tech Companies - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBsNWlwNWN2WjUzU0VLcjRFeV9zbHJHdUdEVTZiV3dYT3BBSUxwajViRXRqdmZ0cDNnTVpwOElPRFJyd0o4MjRkV3dEQ3d1SF85UUVsWFAtR1VNZUJVTktTVU1XNjJTNFlW?oc=5",
+      "summary": "China’s Strategy in Trade War: Threaten U.S. Tech Companies&nbsp;&nbsp;WSJ",
+      "published": "2025-02-09T08:00:00+00:00",
+      "source": "WSJ (via GNews)",
+      "groups": [
+        "Geopolitics",
+        "Global Finance"
+      ],
+      "matched": [
+        "trade war"
+      ],
+      "big": true,
+      "id": "488fcbc4fc9cc5ed"
+    },
+    {
+      "title": "Opinion | The Dumbest Trade War in History - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORjNSc29XWEMxbVJkbGxOUDFHcThxLWx6ZWNoRDVfUHAtYjhaRHl3Z0JLeG4zYjZ0UWl4N2FVRC0wcWFBV1pwR0ZCWGptSVF5S24yWDdKR1RWaXF1T0dTUzNYVzEybEpoMG1ieXQ1eFRweUtJall4VndaUFVGVnhrakZJMUpHU2FHOUxLY24wTUs4dkFGc0pweERXa0k?oc=5",
+      "summary": "Opinion | The Dumbest Trade War in History&nbsp;&nbsp;WSJ",
+      "published": "2025-02-01T08:00:00+00:00",
+      "source": "WSJ (via GNews)",
+      "groups": [
+        "Geopolitics",
+        "Global Finance"
+      ],
+      "matched": [
+        "trade war"
+      ],
+      "big": true,
+      "id": "51d210661f36f504"
+    },
+    {
+      "title": "The Fed Rate Cut Is Here. Our Correspondent Explains What’s at Stake. - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMTZmcG1vNW85dW9Ta2FkWVdKWTVreGhsUklDNDFHbEpVZUhoT1lHQUFqVG92S2R4SGxmeDVNTjByOGhtelRjRWhXYVgwWXVtV2VXeEhId3Z1bXhjMTNaX29UWEZadDJ0VllCOGVUV0hOdXBnQWVsN3FBZndiSS1Ma3I5TlZORFhKeXJkOUUtR2pDaGpyaUtzTTh3dF8?oc=5",
+      "summary": "The Fed Rate Cut Is Here. Our Correspondent Explains What’s at Stake.&nbsp;&nbsp;WSJ",
+      "published": "2024-09-18T07:00:00+00:00",
+      "source": "WSJ (via GNews)",
       "groups": [
         "Global Finance"
       ],
       "matched": [
         "Fed rate",
-        "rate hike"
+        "rate cut"
       ],
       "big": true,
-      "id": "98d190805f8c7c82"
+      "id": "96a17a635f33d384"
+    },
+    {
+      "title": "El Niño Good Boy or Bad? -- Finance & Development, March 2016 - International Monetary Fund | IMF",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1cWtneXg4NXlIcmpIbkJMNFJnSm9mTEJfTzV2T3luX1pOSGdIMXRpZmJqQkFsTW1TdmFfdlRkc050MzNPLWpBQV95WHNTdDVXVzZfbndhdk9wZE54OFpmMmZESUU4T3R5c3BsUVNn?oc=5",
+      "summary": "El Niño Good Boy or Bad? -- Finance & Development, March 2016&nbsp;&nbsp;International Monetary Fund | IMF",
+      "published": "2016-03-04T00:53:02+00:00",
+      "source": "Financial Times (via GNews)",
+      "groups": [
+        "Global Finance"
+      ],
+      "matched": [
+        "IMF"
+      ],
+      "big": false,
+      "id": "66d21a3d47b18115"
     }
   ]
 }

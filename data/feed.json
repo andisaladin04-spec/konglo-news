@@ -1,7 +1,22 @@
 {
-  "updated": "2026-12-23T00:48:09.538850+00:00",
+  "updated": "2026-12-23T06:38:09.535405+00:00",
   "count": 200,
   "items": [
+    {
+      "title": "IHSG Naik ke 5.222 pada Sesi I, Asing Borong Saham BBCA",
+      "link": "https://katadata.co.id/finansial/bursa/6b2b6194cb76d/ihsg-naik-ke-5222-pada-sesi-i-asing-borong-saham-bbca",
+      "summary": "IHSG menguat 0, 69% atau 35, 193 poin ke level 5.222 pada penutupan perdagangan sesi pertama Rabu (23/12). Sebanyak 329 saham naik, 269 saham melemah, sedangkan 234 saham lainnya bergerak stagnan.",
+      "published": "2026-12-23T05:52:00+00:00",
+      "source": "Katadata",
+      "groups": [
+        "Djarum / Hartono"
+      ],
+      "matched": [
+        "BBCA"
+      ],
+      "big": false,
+      "id": "5abd23ee99d425d9"
+    },
     {
       "title": "Asing Lepas Saham-Saham Blue Chip Kala IHSG Lemah, Ini Daftarnya",
       "link": "https://www.cnbcindonesia.com/market/20261223064259-17-796559/asing-lepas-saham-saham-blue-chip-kala-ihsg-lemah-ini-daftarnya",
@@ -3103,21 +3118,6 @@
       ],
       "big": false,
       "id": "d29220944ab9b18d"
-    },
-    {
-      "title": "Menghitung Untung Ekspansi Bisnis Migas ENRG, MEDC, RAJA hingga PGAS - Bisnis Indonesia Premium",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZVUxUWpDWlU1SkJaa0VKVXJ0SkxidW8xZ1NicVpQZlVVbC1HM25yc3NQVFVVUEN1a3luMFJLRWo1TlRQSC1NMU5VemR0S1hlU3g1dWgtTTBLaktqbXFoMlMzbnpxUE95TXVYQ19fbFBoc1l5VUhvMWxuc21sdHRYSk44MVFjNzc0LU5LWWExYXlCWTdXS0I1cTVLMFlPMm5ZZUtSYVRIVnJzNk40bFQzdzFzOFZGNnNpcU5z?oc=5",
-      "summary": "Menghitung Untung Ekspansi Bisnis Migas ENRG, MEDC, RAJA hingga PGAS&nbsp;&nbsp;Bisnis Indonesia Premium",
-      "published": "2026-11-24T22:00:00+00:00",
-      "source": "Bisnis Indonesia (via GNews)",
-      "groups": [
-        "Bakrie"
-      ],
-      "matched": [
-        "ENRG"
-      ],
-      "big": false,
-      "id": "4f7cf6a3b884be0e"
     }
   ]
 }

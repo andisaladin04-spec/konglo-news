@@ -1,7 +1,22 @@
 {
-  "updated": "2026-12-29T09:26:24.896808+00:00",
+  "updated": "2026-12-29T17:28:24.533164+00:00",
   "count": 200,
   "items": [
+    {
+      "title": "IHSG Turun ke 5.120, Saham Infrastruktur EXCL, TLKM, BREN Malah Melonjak",
+      "link": "https://katadata.co.id/finansial/bursa/6b337fdf0eacf/ihsg-turun-ke-5120-saham-infrastruktur-excl-tlkm-bren-malah-melonjak",
+      "summary": "IHSG ditutup turun 1, 03% ke 5.120 pada akhir perdagangan bursa Selasa (29/12). Saham-saham di sektor infrastruktur justru menguat di tengah pelemahan indeks.",
+      "published": "2026-12-29T09:39:00+00:00",
+      "source": "Katadata",
+      "groups": [
+        "Prajogo / Barito"
+      ],
+      "matched": [
+        "BREN"
+      ],
+      "big": true,
+      "id": "8c542d083346c8d4"
+    },
     {
       "title": "Gandeng Denera, Grup Usaha Prajogo Garap Proyek Sampah Jadi Listrik",
       "link": "https://www.cnbcindonesia.com/market/20261229091703-17-797961/gandeng-denera-grup-usaha-prajogo-garap-proyek-sampah-jadi-listrik",
@@ -3094,24 +3109,6 @@
       ],
       "big": true,
       "id": "c45a722631e8cb5a"
-    },
-    {
-      "title": "Indeks Bisnis-27 Ditutup Menguat, Saham BRMS, DEWA, BUMI Pimpin Kenaikan - Bisnis.com - Market",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQakFwZjZvZ3Y1cGNPNEkyaGlySG9VSG1nSC1ZVFFvM2lFbzZkYzZMaVQ5SVR0OFhpQWNhZVVXSkVYY0lMNmg0ZWFoQUdnZU0zSlRqVWpBQkpHV2FNYXRHZG52ZUJiV2tnb1Y1Z0l6cHIzYmM0d3pPYnRnZ0w5cnJ2a1dkNUVoM2NtVmZqZHZJRF9fRjIzY3dEOVFPbGRvODM3dDJYTlFZeEI1UkFZaTlGcGlTeWRGaGV3NUVz?oc=5",
-      "summary": "Indeks Bisnis-27 Ditutup Menguat, Saham BRMS, DEWA, BUMI Pimpin Kenaikan&nbsp;&nbsp;Bisnis.com - Market",
-      "published": "2026-11-27T10:27:10+00:00",
-      "source": "Bisnis Indonesia (via GNews)",
-      "groups": [
-        "Bakrie",
-        "Prajogo / Barito"
-      ],
-      "matched": [
-        "BRMS",
-        "BUMI",
-        "DEWA"
-      ],
-      "big": false,
-      "id": "690587e07f3af19d"
     }
   ]
 }
